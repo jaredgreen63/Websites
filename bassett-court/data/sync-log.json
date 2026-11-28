@@ -1,5 +1,38 @@
 [
   {
+    "at": "2026-11-28T20:42:46.102Z",
+    "adapter": "shiftly",
+    "fetched": 331,
+    "published": 331,
+    "added": [
+      "1C4SJVBP0PS553307",
+      "1GB4YTEY7RF254037",
+      "1GC1KTEY1KF209827"
+    ],
+    "removed": [
+      "1C4RJHBR1T8552515",
+      "1FTEW1CG9GFD48325",
+      "1GCPSCEK2S1135174",
+      "1GT4UREYXSF282771",
+      "3GNAXPEU8JS585013",
+      "JN8BT3BA3RW353645"
+    ],
+    "repriced": [
+      {
+        "id": "1GKKRTKD9FJ291122",
+        "from": 13670,
+        "to": 12559
+      },
+      {
+        "id": "3GCUDCED1RG351754",
+        "from": 37980,
+        "to": 38821
+      }
+    ],
+    "unchanged": 326,
+    "ok": true
+  },
+  {
     "at": "2026-11-27T21:46:44.406Z",
     "adapter": "shiftly",
     "fetched": 334,
@@ -4977,17 +5010,6 @@
       }
     ],
     "unchanged": 331,
-    "ok": true
-  },
-  {
-    "at": "2026-10-02T18:10:40.940Z",
-    "adapter": "shiftly",
-    "fetched": 526,
-    "published": 345,
-    "added": [],
-    "removed": [],
-    "repriced": [],
-    "unchanged": 345,
     "ok": true
   }
 ]
