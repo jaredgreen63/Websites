@@ -1,5 +1,173 @@
 [
   {
+    "at": "2026-12-12T06:19:13.274Z",
+    "adapter": "shiftly",
+    "fetched": 363,
+    "published": 363,
+    "added": [
+      "1C4HJWEG0FL590006",
+      "1C6RREFT1MN660706",
+      "1C6RREJT6RN205770",
+      "5FNRL6H72KB002436"
+    ],
+    "removed": [
+      "1FMCU0J94HUF10284",
+      "1GC4KMEY3TF310341",
+      "1GC4KNE7XTF436175",
+      "1GCPDBEK1PZ193631",
+      "1GCUDEEL6RZ254553",
+      "1GNS6FKL1TR450653",
+      "3GNAXHEG0PL182355",
+      "3GTU9FEL1NG150862",
+      "4JGFF8FE1SB381757",
+      "4S4BTGUD4N3183071"
+    ],
+    "repriced": [
+      {
+        "id": "1FMEE5DP2NLB38863",
+        "from": 37499,
+        "to": 37250
+      },
+      {
+        "id": "1FTFW1RG2SFB70861",
+        "from": 73990,
+        "to": 73829
+      },
+      {
+        "id": "1G1FD3DS0P0150821",
+        "from": 35690,
+        "to": 35390
+      },
+      {
+        "id": "1GCGSBEA0L1108476",
+        "from": 17228,
+        "to": 16998
+      },
+      {
+        "id": "1GCGTDEN7H1280510",
+        "from": 23729,
+        "to": 23889
+      },
+      {
+        "id": "1GCGTEEN1L1148163",
+        "from": 29890,
+        "to": 29605
+      },
+      {
+        "id": "1GCPTFEK9T1108196",
+        "from": 44850,
+        "to": 44734
+      },
+      {
+        "id": "1GCUDJEL7PZ330920",
+        "from": 42650,
+        "to": 42520
+      },
+      {
+        "id": "1GKKRTKD9FJ291122",
+        "from": 12390,
+        "to": 11998
+      },
+      {
+        "id": "1GNERLKS2RJ163999",
+        "from": 39801,
+        "to": 39700
+      },
+      {
+        "id": "1GNEVLKS6RJ212276",
+        "from": 42430,
+        "to": 42349
+      },
+      {
+        "id": "1GNS6FRD5SR311347",
+        "from": 66732,
+        "to": 66590
+      },
+      {
+        "id": "1GNS6GRL7SR159908",
+        "from": 73501,
+        "to": 73390
+      },
+      {
+        "id": "1GNSKFKD3NR199495",
+        "from": 35670,
+        "to": 35550
+      },
+      {
+        "id": "1GNSKPKL5PR390934",
+        "from": 51790,
+        "to": 51529
+      },
+      {
+        "id": "1GTUUGEDXRZ158736",
+        "from": 51959,
+        "to": 51870
+      },
+      {
+        "id": "2GC4KNE71S1184046",
+        "from": 51989,
+        "to": 51800
+      },
+      {
+        "id": "2GC4YME76R1194249",
+        "from": 44114,
+        "to": 43980
+      },
+      {
+        "id": "2GC4YPEY0N1219943",
+        "from": 45929,
+        "to": 45780
+      },
+      {
+        "id": "3MW43CM05S8F33925",
+        "from": 47680,
+        "to": 47463
+      },
+      {
+        "id": "3TMDZ5BN1NM128927",
+        "from": 32470,
+        "to": 32360
+      },
+      {
+        "id": "4S4BTAPC5P3214234",
+        "from": 27188,
+        "to": 26890
+      },
+      {
+        "id": "5FNRL6H74KB074965",
+        "from": 20998,
+        "to": 20751
+      },
+      {
+        "id": "5FNYG2H71SB009547",
+        "from": 38790,
+        "to": 38600
+      },
+      {
+        "id": "5TFDY5F19JX679962",
+        "from": 29990,
+        "to": 29820
+      },
+      {
+        "id": "JN8AY2DB1P9830243",
+        "from": 40390,
+        "to": 40150
+      },
+      {
+        "id": "JTDACAAJXT3039402",
+        "from": 45990,
+        "to": 45800
+      },
+      {
+        "id": "NMTKHMBXXJR061517",
+        "from": 13400,
+        "to": 13299
+      }
+    ],
+    "unchanged": 331,
+    "ok": true
+  },
+  {
     "at": "2026-12-11T06:20:52.608Z",
     "adapter": "shiftly",
     "fetched": 369,
@@ -5084,37 +5252,6 @@
     ],
     "repriced": [],
     "unchanged": 320,
-    "ok": true
-  },
-  {
-    "at": "2026-10-11T17:53:09.686Z",
-    "adapter": "shiftly",
-    "fetched": 327,
-    "published": 327,
-    "added": [
-      "KL77LGEP4TC226031"
-    ],
-    "removed": [
-      "1GCPKBEK0TZ409226",
-      "3MVDMBBL3TM115149",
-      "3N1CP5BV4PL471194",
-      "KL77LHEP2TC257252",
-      "KL77LHEP8TC257305",
-      "KL79MMSLXTB296581"
-    ],
-    "repriced": [
-      {
-        "id": "1GNSCNKD8MR110705",
-        "from": 39656,
-        "to": 39995
-      },
-      {
-        "id": "5TDABAA51TS003652",
-        "from": 47980,
-        "to": 48920
-      }
-    ],
-    "unchanged": 324,
     "ok": true
   }
 ]
