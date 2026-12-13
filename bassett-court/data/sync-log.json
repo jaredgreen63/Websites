@@ -1,5 +1,16 @@
 [
   {
+    "at": "2026-12-13T05:00:02.057Z",
+    "adapter": "shiftly",
+    "fetched": 363,
+    "published": 363,
+    "added": [],
+    "removed": [],
+    "repriced": [],
+    "unchanged": 363,
+    "ok": true
+  },
+  {
     "at": "2026-12-12T06:19:13.274Z",
     "adapter": "shiftly",
     "fetched": 363,
@@ -5233,25 +5244,6 @@
       }
     ],
     "unchanged": 297,
-    "ok": true
-  },
-  {
-    "at": "2026-10-12T21:31:18.582Z",
-    "adapter": "shiftly",
-    "fetched": 320,
-    "published": 320,
-    "added": [],
-    "removed": [
-      "1GCPSBEK4S1230202",
-      "1GCPSBEK8T1284636",
-      "1GNS6FKL4TR451084",
-      "1GNS6FRD6SR383612",
-      "5N1AT3BA6MC793209",
-      "5TDABAA51TS003652",
-      "5TFCZ5AN8KX173463"
-    ],
-    "repriced": [],
-    "unchanged": 320,
     "ok": true
   }
 ]
