@@ -1,5 +1,51 @@
 [
   {
+    "at": "2026-12-18T17:57:37.571Z",
+    "adapter": "shiftly",
+    "fetched": 373,
+    "published": 373,
+    "added": [
+      "1GCPKBEK6TZ574004",
+      "1GCPKBEK8TZ574408",
+      "1GCPSBEE1V1132212",
+      "1GCPSBEE3V1132163",
+      "1GCPSBEE6V1132223",
+      "1GCPSBEE7V1132215",
+      "1GCPSBEE8V1132661",
+      "1GCPSBEE9V1132734",
+      "1GCPSBEEXV1132001",
+      "1GCPSBEK8T1335259",
+      "1GCPTEEE8V1132545",
+      "1GNERGKS2VJ212992",
+      "1GNERGKS4VJ213674",
+      "1GNERGKS9VJ215548",
+      "1GNERGKS9VJ218076",
+      "1GNERKKS5VJ211077",
+      "1GNERKKSXVJ209809",
+      "1GNEVJKS0VJ209825",
+      "1GNEVJKS2VJ213035",
+      "2GCUKDED2T1260889",
+      "2GCUKDED7T1261018",
+      "2GCUKDED9T1261344",
+      "3GNARHEG8VL225525",
+      "KL77LFEP0TC306694",
+      "KL77LGEP8TC307338",
+      "KL77LHEP1TC307686",
+      "KL77LHEP2TC307017",
+      "KL79MPSL7TB287936"
+    ],
+    "removed": [
+      "1GCPSCEK0T1328005",
+      "1GNS5FKD2TR472611",
+      "1GNS6TKL0TR379945",
+      "1GNS6TKL8TR450213",
+      "3GCUKCED5TG397827"
+    ],
+    "repriced": [],
+    "unchanged": 345,
+    "ok": true
+  },
+  {
     "at": "2026-12-17T18:11:06.027Z",
     "adapter": "shiftly",
     "fetched": 350,
@@ -5178,65 +5224,6 @@
     ],
     "repriced": [],
     "unchanged": 308,
-    "ok": true
-  },
-  {
-    "at": "2026-10-18T16:19:45.614Z",
-    "adapter": "shiftly",
-    "fetched": 319,
-    "published": 319,
-    "added": [
-      "1GNSCJKC5FR290311"
-    ],
-    "removed": [
-      "1GCGSDEN4M1145742",
-      "1GCGTDEN1K1174979",
-      "1GTUUEEL6PZ325036",
-      "3GCUKHEL7TG460527",
-      "3GNARHEG1VL198300",
-      "3GNKBFRS8LS576580",
-      "KL77LFEP1TC257103",
-      "KL77LGEP0TC253520",
-      "KL79MMSL7TB276661"
-    ],
-    "repriced": [
-      {
-        "id": "1GCPTFEK9T1108196",
-        "from": 45683,
-        "to": 45380
-      },
-      {
-        "id": "1GKENRKS3RJ167295",
-        "from": 46582,
-        "to": 46289
-      },
-      {
-        "id": "1GKS2BKD1MR124508",
-        "from": 33260,
-        "to": 33109
-      },
-      {
-        "id": "1GNSKFKD3NR199495",
-        "from": 37685,
-        "to": 37425
-      },
-      {
-        "id": "1GNSKRKD5RR274933",
-        "from": 59657,
-        "to": 59470
-      },
-      {
-        "id": "2GC4YREY4P1702687",
-        "from": 53000,
-        "to": 52890
-      },
-      {
-        "id": "5NMS54AL4PH490382",
-        "from": 24303,
-        "to": 23883
-      }
-    ],
-    "unchanged": 311,
     "ok": true
   }
 ]
