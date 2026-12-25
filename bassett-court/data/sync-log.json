@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-12-25T19:09:52.586Z",
+    "adapter": "shiftly",
+    "fetched": 391,
+    "published": 391,
+    "added": [
+      "1FTFW1E83NFA23502",
+      "1GCPABEK1TZ587049",
+      "1GCPABEK2TZ586458",
+      "1GCPKBEK3TZ585770",
+      "1GCPKWEK3TZ591916",
+      "1GCPKWEK5TZ591948",
+      "1GCPSBEE3V1140358",
+      "1GCPSBEE3V1143289",
+      "1GCPSBEE4V1141616",
+      "1GCPSBEE6V1132660",
+      "1GCPSBEE7V1106133",
+      "1GCPSBEE7V1140301",
+      "1GCPSBEEXV1132662",
+      "1GCPSCEE7V1130843",
+      "1GCPTBEE0V1141450",
+      "1GCPTBEE8V1141471",
+      "1GCPTDEE3V1139848",
+      "1GCPTDEEXV1139250",
+      "1GNERGKS1VJ213745",
+      "1GNERGKS3VJ217442",
+      "1GNERGKS4VJ217028",
+      "1GNERGKS5VJ216745",
+      "2GCUKEED2T1262518",
+      "3GNKBCR4XTS200771",
+      "3GTU2VEC7EG361742"
+    ],
+    "removed": [
+      "1GTPUEEL2NZ549754",
+      "3GNKBCRS2LS588545"
+    ],
+    "repriced": [],
+    "unchanged": 366,
+    "ok": true
+  },
+  {
     "at": "2026-12-24T19:21:24.786Z",
     "adapter": "shiftly",
     "fetched": 368,
@@ -6074,52 +6114,6 @@
       "KL77LJEP9TC256705"
     ],
     "repriced": [],
-    "unchanged": 305,
-    "ok": true
-  },
-  {
-    "at": "2026-10-25T16:56:35.043Z",
-    "adapter": "shiftly",
-    "fetched": 312,
-    "published": 312,
-    "added": [
-      "1FTEW1C8XHFC04454",
-      "1GCUYEEDXMZ440750",
-      "1N4BL4CV4NN414476",
-      "3MW43CM05S8F33925",
-      "KL77LJEP4TC233204"
-    ],
-    "removed": [
-      "1G1YB2D72K5105508",
-      "1GCGTDEN2H1212616",
-      "1GCUKEEL8TZ474600",
-      "1GCUYHEL4NZ177391",
-      "1GCVKREC1HZ142310",
-      "1GNS6PKD4VR121625",
-      "1GTP2DEKXT1164686",
-      "2C3CDZJG7NH174799",
-      "3GCPYFEDXMG302631",
-      "3GCUDHEL2PG307800",
-      "3GCUKEED0TG447044",
-      "3GNARHEG0VL179043",
-      "3GNAXHEG0RL213641",
-      "3GTP9GEK4NG116084",
-      "3N1AB8CV9NY254293",
-      "JTNKHMBX6K1027389",
-      "WDDZF6EB2JA399241"
-    ],
-    "repriced": [
-      {
-        "id": "1FTFW1RG2SFB70861",
-        "from": 74880,
-        "to": 75000
-      },
-      {
-        "id": "1GCUDEEL6RZ254553",
-        "from": 49780,
-        "to": 50000
-      }
-    ],
     "unchanged": 305,
     "ok": true
   }
