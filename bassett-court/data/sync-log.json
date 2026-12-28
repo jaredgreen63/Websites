@@ -1,5 +1,126 @@
 [
   {
+    "at": "2026-12-28T23:09:55.084Z",
+    "adapter": "shiftly",
+    "fetched": 385,
+    "published": 385,
+    "added": [],
+    "removed": [
+      "1GC4KPE79TF443453",
+      "1GCPSBEK4T1335257",
+      "1GCPSCEK2S1135174",
+      "1GCPTEEK5T1246523",
+      "1GNERLKS6VJ209277",
+      "2GCUKDED5T1261356",
+      "2GCUKEED2T1262518",
+      "KL77LGEP8TC307338"
+    ],
+    "repriced": [
+      {
+        "id": "1C4PJXDG8RW275038",
+        "from": 31351,
+        "to": 30985
+      },
+      {
+        "id": "1C4RJKBG9M8135267",
+        "from": 22094,
+        "to": 21979
+      },
+      {
+        "id": "1C6SRFFT7PN574926",
+        "from": 34406,
+        "to": 33796
+      },
+      {
+        "id": "1C6SRFFT8LN117567",
+        "from": 25316,
+        "to": 24979
+      },
+      {
+        "id": "1G1YU3D61G5602452",
+        "from": 69980,
+        "to": 69700
+      },
+      {
+        "id": "1GC1KVE82FF576737",
+        "from": 37979,
+        "to": 36253
+      },
+      {
+        "id": "1GCPWCED2NZ126096",
+        "from": 28141,
+        "to": 27822
+      },
+      {
+        "id": "1GCUYDED3MZ401962",
+        "from": 30524,
+        "to": 29989
+      },
+      {
+        "id": "1GNERGKW1PJ251319",
+        "from": 26446,
+        "to": 26639
+      },
+      {
+        "id": "1GNS6GRL2SR266574",
+        "from": 72728,
+        "to": 71883
+      },
+      {
+        "id": "1GTP9EEL2LZ346393",
+        "from": 27390,
+        "to": 26980
+      },
+      {
+        "id": "2GCUDEED5R1206074",
+        "from": 40980,
+        "to": 40531
+      },
+      {
+        "id": "3GCUDFEL0NG598265",
+        "from": 38594,
+        "to": 38192
+      },
+      {
+        "id": "3VVEX7B22PM366348",
+        "from": 20472,
+        "to": 19800
+      },
+      {
+        "id": "5FPYK3F56PB004378",
+        "from": 28771,
+        "to": 28507
+      },
+      {
+        "id": "5TDESKFC9TS229260",
+        "from": 58198,
+        "to": 56358
+      },
+      {
+        "id": "7SVAAABA4TX076254",
+        "from": 76980,
+        "to": 76537
+      },
+      {
+        "id": "JN8AY2NF8H9304498",
+        "from": 11980,
+        "to": 11759
+      },
+      {
+        "id": "JTEKU5JR4R6236292",
+        "from": 54654,
+        "to": 54116
+      },
+      {
+        "id": "JTJAM7BX6M5291542",
+        "from": 43899,
+        "to": 43474
+      }
+    ],
+    "unchanged": 365,
+    "ok": true
+  },
+  {
     "at": "2026-12-27T18:19:33.274Z",
     "adapter": "shiftly",
     "fetched": 393,
@@ -6118,51 +6239,6 @@
       }
     ],
     "unchanged": 303,
-    "ok": true
-  },
-  {
-    "at": "2026-10-28T18:37:35.159Z",
-    "adapter": "shiftly",
-    "fetched": 315,
-    "published": 315,
-    "added": [
-      "1GNEVJKS0VJ140960",
-      "1GNSKRKL7PR542529",
-      "3GCPDBEK2PG119831",
-      "3VV2C7B29SM083050"
-    ],
-    "removed": [
-      "1GNSKPKDXPR530517",
-      "5XYP64GC1SG647038"
-    ],
-    "repriced": [
-      {
-        "id": "1C4RJKBG8N8583114",
-        "from": 24370,
-        "to": 23290
-      },
-      {
-        "id": "1FTFW1E57PKE62234",
-        "from": 33612,
-        "to": 32647
-      },
-      {
-        "id": "1GNERGKS3TJ115765",
-        "from": 36590,
-        "to": 36294
-      },
-      {
-        "id": "1GNS6SKD9TR161070",
-        "from": 74561,
-        "to": 71977
-      },
-      {
-        "id": "3GCPWDEDXMG124827",
-        "from": 27973,
-        "to": 27375
-      }
-    ],
-    "unchanged": 306,
     "ok": true
   }
 ]
