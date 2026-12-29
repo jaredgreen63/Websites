@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T23:09:55.084Z",
+  "generatedAt": "2026-12-29T20:36:08.284Z",
   "sourceUrl": "https://www.escudechevrolet.com/",
   "sourceName": "Escude Chevrolet",
   "adapter": "shiftly",
   "markupRate": 0,
-  "vehicleCount": 385,
+  "vehicleCount": 383,
   "vehicles": [
     {
       "id": "1C4HJWEG0FL590006",
@@ -49,7 +49,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Jeep/2015-Jeep-Wrangler-Unlimited-4b9718f3ac181099731b9f3a85cb5f31.htm",
       "slug": "2015-jeep-wrangler-unlimited-sahara-590006",
       "firstSeenAt": "2026-12-12T06:19:13.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C4PJLDX6KD284637",
@@ -93,7 +93,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Jeep/2019-Jeep-Cherokee-ad6fd12dac184eb720e623dc8d9ef05b.htm",
       "slug": "2019-jeep-cherokee-limited-284637",
       "firstSeenAt": "2026-12-24T19:21:24.786Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C4PJXDG8RW275038",
@@ -138,7 +138,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Jeep/2024-Jeep-Wrangler-93b1ec55ac18453d374d040533de2d5e.htm",
       "slug": "2024-jeep-wrangler-sport-s-275038",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C4RJKBG9M8135267",
@@ -183,7 +183,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Jeep/2021-Jeep-Grand-Cherokee-L-7ede3646ac180630cda592b869c601fa.htm",
       "slug": "2021-jeep-grand-cherokee-l-limited-135267",
       "firstSeenAt": "2026-12-16T06:18:13.955Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C4SJVFP6PS507054",
@@ -202,7 +202,7 @@
       "exteriorColor": "Bright White Clearcoat",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 60946,
+      "mileage": 60950,
       "availability": null,
       "dealer": null,
       "sourcePrice": 43065,
@@ -219,7 +219,7 @@
       "sourceUrl": null,
       "slug": "2023-jeep-grand-wagoneer-series-ii-507054",
       "firstSeenAt": "2026-12-27T18:19:33.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C6RJTEG4SL519962",
@@ -238,7 +238,7 @@
       "exteriorColor": "Crystal Metallic",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 11201,
+      "mileage": 11224,
       "availability": null,
       "dealer": null,
       "sourcePrice": 42590,
@@ -264,7 +264,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Jeep/2025-Jeep-Gladiator-cadb5080ac181c475a3a21a4005b304d.htm",
       "slug": "2025-jeep-gladiator-mojave-519962",
       "firstSeenAt": "2026-11-11T19:58:03.154Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C6RR7LT9NS240758",
@@ -309,7 +309,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ram/2022-Ram-1500-Classic-df750dedac1813160b058643eca97a43.htm",
       "slug": "2022-ram-1500-classic-warlock-240758",
       "firstSeenAt": "2026-11-14T18:37:36.430Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C6RREFT1MN660706",
@@ -353,7 +353,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ram/2021-Ram-1500-93b1ed60ac181f936143670f22635b57.htm",
       "slug": "2021-ram-1500-big-horn-lone-star-660706",
       "firstSeenAt": "2026-12-12T06:19:13.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C6SRFFT7PN574926",
@@ -397,7 +397,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ram/2023-Ram-1500-a3286795ac181f936143670f9d91dfe3.htm",
       "slug": "2023-ram-1500-big-horn-lone-star-574926",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1C6SRFFT8LN117567",
@@ -442,7 +442,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ram/2020-Ram-1500-8e8ee46fac183b79e2f63c22904664bf.htm",
       "slug": "2020-ram-1500-big-horn-lone-star-117567",
       "firstSeenAt": "2026-12-17T18:11:06.027Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FA6P8CF8H5213190",
@@ -486,7 +486,7 @@
       "sourceUrl": null,
       "slug": "2017-ford-mustang-gt-213190",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FMCU0G6XLUA83375",
@@ -530,7 +530,7 @@
       "sourceUrl": null,
       "slug": "2020-ford-escape-se-a83375",
       "firstSeenAt": "2026-12-24T19:21:24.786Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FMEE5DP2NLB38863",
@@ -575,7 +575,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ford/2022-Ford-Bronco-b2d4ecc2ac18065879bcb5eb0be987c6.htm",
       "slug": "2022-ford-bronco-badlands-b38863",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FMJK2AT8HEA43918",
@@ -611,7 +611,7 @@
       "sourceUrl": null,
       "slug": "2017-ford-expedition-el-limited-a43918",
       "firstSeenAt": "2026-12-27T18:19:33.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FT8W2BN8VEC67970",
@@ -656,7 +656,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ford/2027-Ford-Super-Duty-F-250-SRW-3c23a2d6ac183410e003442aa2eb4749.htm",
       "slug": "2027-ford-f-250sd-xl-c67970",
       "firstSeenAt": "2026-12-02T11:32:01.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FTEX2KP3SKD15664",
@@ -701,7 +701,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ford/2025-Ford-F-150-a73667acac1804f1bc7bba62ba393596.htm",
       "slug": "2025-ford-f-150-stx-d15664",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FTFW1E83NFA23502",
@@ -717,10 +717,10 @@
       "transmission": "10-Speed Automatic",
       "fuelType": "Gasoline",
       "engine": "3.5L V6 EcoBoost",
-      "exteriorColor": "Antimatter Blue Metallic",
-      "interiorColor": "Medium Dark Slate",
+      "exteriorColor": "Blue Metallic",
+      "interiorColor": "Black W/Medium Dark Slate",
       "doors": null,
-      "mileage": 97819,
+      "mileage": 97820,
       "availability": null,
       "dealer": null,
       "sourcePrice": 32269,
@@ -731,11 +731,11 @@
         "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/d113d418-1768-4b03-99e3-ae44c6161235.jpg"
       ],
       "features": [],
-      "description": "Check out all these great option's Bed Utility Package (BoxLink, LED Box Lighting, Tailgate Step w/Tailgate Work Surface, and Zone Lighting), Equipment Group 302A High (Auto-Dimming Rear-View Mirror, Class IV Trailer Hitch Receiver, LED Sideview Mirror Spotlights, Power Glass Heated Sideview Mirrors, Radio: AM/FM SiriusXM w/360L, and SYNC 4 w/Enhanced Voice Recognition), Ford Co-Pilot360 Assist 2.0 (DISC) (Connected Built-In Navigation (DISC), Evasive Steering Assist, Intelligent Adaptive Cruise Control w/Stop & Go, Intersection Assist, and Speed Sign Recognition), FX4 Off-Road Package (Tray Style Floor Liner (47W)), Trailer Tow Package (Integrated Trailer Brake Controller and Pro Trailer Backup Assist), XLT Chrome Appearance Package (2-Bar Style Grille w/Chrome 2 Minor Bars, Bright Polished Step Bars, Chrome Door & Tailgate Handles w/Body-Color Bezel, Chrome Single-Tip Exhaust, and Wheels: 18\" Chrome-Like PVD), 4WD, 360 Degree Camera, 4-Wheel Disc Brakes, 6 Speakers, ABS brakes, Air Conditioning, Alloy wheels, AM/FM radio, Auto High-beam Headlights, Auto Start-Stop Removal, Brake assist, Bumpers: chrome, Cloth 40/20/40 Front Seat, Compass, Delay-off headlights, Driver door bin, Driver vanity mirror, Dual front impact airbags, Dual front side impact airbags, Electronic Locking w/3.31 Axle Ratio, Electronic Stability Control, Emergency communication system: SYNC 4 911 Assist, Exterior Parking Camera Rear, Front anti-roll bar, Front Center Armrest w/Storage, Front fog lights, Front reading lights, Front wheel independent suspension, Fully automatic headlights, Heated door mirrors, Illuminated entry, Interior Work Surface, Low tire pressure warning, Occupant sensing airbag, Outside temperature display, Overhead airbag, Overhead console, Panic alarm, Passenger door bin, Passenger vanity mirror, Power door mirrors, Power steering, Power windows, Power-Sliding Rear Window, Pro Power Onboard - 2KW, Radio data system, Radio: AM/FM Stereo w/6 Speakers, Rear reading lights, Rear step bumper, Rear window defroster, Remote keyless entry, Remote Start System, Security system, Speed control, Speed-sensing steering, Split folding rear seat, Steering wheel mounted audio controls, SYNC 4, Tachometer, Telescoping steering wheel, Tilt steering wheel, Traction control, Trip computer, Variably intermittent wipers, Voltmeter, Wheels: 17\" Silver Painted Aluminum, and Wheels: 20\" Chrome-Like PVD. Due to our amazing pricing, please call before coming down to ensure the vehicle is still available!4WD. Features:Equipment Group 302A High|Electronic Locking w/3.31 Axle Ratio|Wheels: 17\" Silver Painted Aluminum|Wheels: 18\" Chrome-Like PVD|Wheels: 20\" Chrome-Like PVD|Cloth 40/20/40 Front Seat|Radio: AM/FM Stereo w/6 Speakers|Radio: AM/FM SiriusXM w/360L|360 Degree Camera|Bed Utility Package|XLT Chrome Appearance Package|FX4 Off-Road Package|Class IV Trailer Hitch Receiver|Ford Co-Pilot360 Assist 2.0 (DISC)|Trailer Tow Package|Interior Work Surface|Auto Start-Stop Removal|Power-Sliding Rear Window|SYNC 4 w/Enhanced Voice Recognition|Integrated Trailer Brake Controller|Power Glass Heated Sideview Mirrors|LED Sideview Mirror Spotlights|Remote Start System|Connected Built-In Navigation (DISC)|Pro Power Onboard - 2KW|Tray Style Floor Liner (47W)|BoxLink|Bright Polished Step Bars|Chrome Door & Tailgate Handles w/Body-Color Bezel|2-Bar Style Grille w/Chrome 2 Minor Bars|Chrome Single-Tip Exhaust|Zone Lighting|Intelligent Adaptive Cruise Control w/Stop & Go|Evasive Steering Assist|Intersection Assist|LED Box Lighting|Auto-Dimming Rear-View Mirror|Pro Trailer Backup Assist|Speed Sign Recognition|SYNC 4|Tailgate Step w/Tailgate Work Surface|4-Wheel Disc Brakes|Emergency communication system: SYNC 4 911 Assist|Auto High-beam Headlights|Exterior Parking Camera Rear|Front Center Armrest w/Storage|Compass|Front beverage holders|Variably intermittent wipers|Trip computer|Traction control|Tilt steering wheel|Telescoping steering wheel|Steering wheel mounted audio controls|Split folding rear seat|Speed-sensing steering|Speed control|Security system|Remote keyless entry|Rear window defroster|Rear step bumper|Rear reading lights|Radio data system|Power windows|Power steering|Power door mirrors|Passenger vanity mirror|Passenger door bin|Panic alarm|Overhead console|Overhead airbag|Outside temperature display|Occupant sensing airbag|Low tire pressure warning|Illuminated entry|Heated door mirrors|Fully automatic headlights|Front wheel independent suspension|Front reading lights|Front fog lights|Front anti-roll bar|Dual front side impact airbags|Dual front impact airbags|Driver vanity mirror|Driver door bin|Delay-off headlights|Bumpers: chrome|Brake assist|Alloy wheels|AM/FM radio|ABS brakes|Voltmeter|Tachometer|Electronic Stability Control|Air Conditioning|6 Speakers",
+      "description": "Check out all these great option's Bed Utility Package (BoxLink, LED Box Lighting, Tailgate Step w/Tailgate Work Surface, and Zone Lighting), Equipment Group 302A High (Class IV Trailer Hitch Receiver), Ford Co-Pilot360 Assist 2.0 (DISC) (Connected Built-In Navigation (DISC), Evasive Steering Assist, Intelligent Adaptive Cruise Control w/Stop & Go, Intersection Assist, and Speed Sign Recognition), FX4 Off-Road Package (Tray Style Floor Liner (47W)), Trailer Tow Package (Integrated Trailer Brake Controller and Pro Trailer Backup Assist), 4WD, 360 Degree Camera, 4-Wheel Disc Brakes, 6 Speakers, ABS brakes, Air Conditioning, Alloy wheels, AM/FM radio, Auto High-beam Headlights, Auto Start-Stop Removal, Brake assist, Bumpers: chrome, Cloth 40/20/40 Front Seat, Compass, Delay-off headlights, Driver door bin, Driver vanity mirror, Dual front impact airbags, Dual front side impact airbags, Electronic Locking w/3.31 Axle Ratio, Electronic Stability Control, Emergency communication system: SYNC 4 911 Assist, Exterior Parking Camera Rear, Front anti-roll bar, Front Center Armrest w/Storage, Front fog lights, Front reading lights, Front wheel independent suspension, Fully automatic headlights, Heated door mirrors, Illuminated entry, Interior Work Surface, Low tire pressure warning, Occupant sensing airbag, Outside temperature display, Overhead airbag, Overhead console, Panic alarm, Passenger door bin, Passenger vanity mirror, Power door mirrors, Power steering, Power windows, Power-Sliding Rear Window, Pro Power Onboard - 2KW, Radio data system, Radio: AM/FM Stereo w/6 Speakers, Rear reading lights, Rear step bumper, Rear window defroster, Remote keyless entry, Security system, Speed control, Speed-sensing steering, Split folding rear seat, Steering wheel mounted audio controls, SYNC 4, Tachometer, Telescoping steering wheel, Tilt steering wheel, Traction control, Trip computer, Variably intermittent wipers, Voltmeter, Wheels: 17\" Silver Painted Aluminum, and Wheels: 20\" Chrome-Like PVD. Due to our amazing pricing, please call before coming down to ensure the vehicle is still available!4WD. Features:Equipment Group 302A High|Electronic Locking w/3.31 Axle Ratio|Wheels: 17\" Silver Painted Aluminum|Wheels: 20\" Chrome-Like PVD|Cloth 40/20/40 Front Seat|Radio: AM/FM Stereo w/6 Speakers|360 Degree Camera|Bed Utility Package|Class IV Trailer Hitch Receiver|Ford Co-Pilot360 Assist 2.0 (DISC)|Trailer Tow Package|FX4 Off-Road Package|Interior Work Surface|Auto Start-Stop Removal|Power-Sliding Rear Window|Integrated Trailer Brake Controller|Connected Built-In Navigation (DISC)|Pro Power Onboard - 2KW|Tray Style Floor Liner (47W)|BoxLink|Zone Lighting|Intelligent Adaptive Cruise Control w/Stop & Go|Evasive Steering Assist|Intersection Assist|LED Box Lighting|Pro Trailer Backup Assist|Speed Sign Recognition|SYNC 4|Tailgate Step w/Tailgate Work Surface|4-Wheel Disc Brakes|Emergency communication system: SYNC 4 911 Assist|Auto High-beam Headlights|Exterior Parking Camera Rear|Front Center Armrest w/Storage|Compass|Front beverage holders|Variably intermittent wipers|Trip computer|Traction control|Tilt steering wheel|Telescoping steering wheel|Steering wheel mounted audio controls|Split folding rear seat|Speed-sensing steering|Speed control|Security system|Remote keyless entry|Rear window defroster|Rear step bumper|Rear reading lights|Radio data system|Power windows|Power steering|Power door mirrors|Passenger vanity mirror|Passenger door bin|Panic alarm|Overhead console|Overhead airbag|Outside temperature display|Occupant sensing airbag|Low tire pressure warning|Illuminated entry|Heated door mirrors|Fully automatic headlights|Front wheel independent suspension|Front reading lights|Front fog lights|Front anti-roll bar|Dual front side impact airbags|Dual front impact airbags|Driver vanity mirror|Driver door bin|Delay-off headlights|Bumpers: chrome|Brake assist|Alloy wheels|AM/FM radio|ABS brakes|Voltmeter|Tachometer|Electronic Stability Control|Air Conditioning|6 Speakers",
       "sourceUrl": null,
       "slug": "2022-ford-f-150-xlt-a23502",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1FTFW1RG2SFB70861",
@@ -780,7 +780,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ford/2025-Ford-F-150-6f393a6fac1813b262e6ac10db1cbed9.htm",
       "slug": "2025-ford-f-150-raptor-b70861",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G11Z5S36LU101287",
@@ -824,7 +824,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2020-Chevrolet-Impala-ad6fd851ac18439c9c497096936c379f.htm",
       "slug": "2020-chevrolet-impala-lt-101287",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1FB1RX4L0110041",
@@ -859,7 +859,7 @@
       "sourceUrl": null,
       "slug": "2020-chevrolet-camaro-1lt-110041",
       "firstSeenAt": "2026-12-27T18:19:33.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1FD3DS0P0150821",
@@ -904,7 +904,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Camaro-08a021a6ac1800af6b1f365cf4dfd2b2.htm",
       "slug": "2023-chevrolet-camaro-3lt-150821",
       "firstSeenAt": "2026-11-22T20:06:06.361Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1FY6EV3VF124013",
@@ -949,7 +949,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Bolt-95a0b24aac185bc6fc1af9b529dc5b91.htm",
       "slug": "2027-chevrolet-bolt-ev-lt-124013",
       "firstSeenAt": "2026-10-02T10:01:14.520Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1FY6EV6VF128069",
@@ -994,7 +994,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Bolt-8287f3bdac181f93afca8f1546f7364c.htm",
       "slug": "2027-chevrolet-bolt-ev-lt-128069",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1YB2D51V5103607",
@@ -1039,7 +1039,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Corvette-Stingray-ed2cf973ac18436083e27fb6a189cd6a.htm",
       "slug": "2027-chevrolet-corvette-stingray-103607",
       "firstSeenAt": "2026-10-27T18:31:45.520Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1YF2D36V5601207",
@@ -1084,7 +1084,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Corvette-Z06-ce0f4785ac185b5f61b2aa79f54a8b78.htm",
       "slug": "2027-chevrolet-corvette-z06-601207",
       "firstSeenAt": "2026-10-27T18:31:45.520Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1G1YU3D61G5602452",
@@ -1128,7 +1128,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2016-Chevrolet-Corvette-Z06-8e8ee5ceac181ba02dc05d2c6a033b5b.htm",
       "slug": "2016-chevrolet-corvette-z06-602452",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GB4YTEY7RF254037",
@@ -1173,7 +1173,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Silverado-3500-HD-Chassis-Cab-3c239f81ac18037e9f76b2d24775b3e0.htm",
       "slug": "2024-chevrolet-silverado-3500hd-lt-254037",
       "firstSeenAt": "2026-11-28T20:42:46.102Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC1KNE77TF446715",
@@ -1218,7 +1218,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-c089e7a7ac18107a46456fb596ca129e.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-446715",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC1KVE82FF576737",
@@ -1262,7 +1262,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2015-Chevrolet-Silverado-2500-HD-60d3ec71ac185ed4d52f455c1019933d.htm",
       "slug": "2015-chevrolet-silverado-2500hd-lt-576737",
       "firstSeenAt": "2026-12-08T23:53:05.594Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KME74TF427840",
@@ -1307,7 +1307,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-63a3e2d3ac1822f5a3c0cac92403d418.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-427840",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KME75TF427698",
@@ -1352,7 +1352,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-63a3e5b7ac181183f6af7e15ed88eafe.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-427698",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNE71TF426215",
@@ -1397,7 +1397,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-4f0907a5ac185717b4a3638e6c6af15c.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-426215",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNE7XTF429713",
@@ -1442,7 +1442,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-7d948b39ac18224eefc6e7de7e0d77d5.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-429713",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNEY6TF313370",
@@ -1487,7 +1487,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-92d81cf9ac1822a711278b17bde68f1f.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-313370",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNEY9TF313380",
@@ -1532,7 +1532,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-92d820eaac18253135a6da027b71a5dd.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-313380",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNEYXTF313355",
@@ -1577,7 +1577,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-8debee39ac181b1b4ac2fb7f235080f9.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-313355",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KNEYXTF313372",
@@ -1622,7 +1622,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-c6209457ac181e22457d1d2059868d4c.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-313372",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4KPEY5TF309712",
@@ -1667,7 +1667,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-b71daf58ac182b914f32918687040db0.htm",
       "slug": "2026-chevrolet-silverado-2500hd-ltz-309712",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC4YME74RF122393",
@@ -1712,7 +1712,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Silverado-2500-HD-d5276880ac1825ab02ff5b2e1ae78c41.htm",
       "slug": "2024-chevrolet-silverado-2500hd-custom-122393",
       "firstSeenAt": "2026-11-11T19:58:03.154Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GC5KNE77TF390129",
@@ -1757,7 +1757,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-df759bbaac18100891b135ef1b139221.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-390129",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPABEK1TZ587049",
@@ -1802,7 +1802,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-60d52f5aac185ed4d52f455c321ef746.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-587049",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPABEK2TZ586458",
@@ -1847,7 +1847,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-4182787bac183e02992f4da666632670.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-586458",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPABEK6TZ585894",
@@ -1892,52 +1892,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-4674b621ac183e02992f4da66af2d1c8.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-585894",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
-    },
-    {
-      "id": "1GCPABEK9TZ579202",
-      "vin": "1GCPABEK9TZ579202",
-      "stockNumber": "TZ579202",
-      "condition": "new",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "trim": "Custom",
-      "bodyStyle": "Truck",
-      "drivetrain": "RWD",
-      "transmission": "8-Speed Automatic",
-      "fuelType": "Gasoline",
-      "engine": "2.7L I4 Turbocharged DOHC",
-      "exteriorColor": "Black",
-      "interiorColor": "Black",
-      "doors": null,
-      "mileage": 19,
-      "availability": null,
-      "dealer": null,
-      "sourcePrice": 41370,
-      "sourceMsrp": null,
-      "price": 44370,
-      "markupRate": 0,
-      "images": [
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/6847faef-25cc-45dd-a32e-8b3638016b27.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/190f294d-a175-4962-98fb-ed201a95b10a.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/f21eb1b7-7fc5-4494-b76f-4bce59c831c5.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/ae91f5dd-753f-4646-b664-9ddca688926b.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/83575a90-6984-4605-8639-83c121ebb32f.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/0f72602b-5911-402d-910a-bfe884b304ac.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/8f5b6a1f-3327-45e4-9913-7d2c1793afe7.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/13b27019-4131-4ce6-80ef-b2e7a7575cf7.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/102ee705-f1c2-4908-b6ea-9d8a9ed551e6.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/27aed5aa-aeb8-45ea-a408-11a1dacd842f.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/3bb72a23-894b-434b-b759-d3d31929b09a.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/338c6cb0-ed12-4f4c-bbe0-14a86d5c900b.jpg"
-      ],
-      "features": [],
-      "description": "Black 2026 Chevrolet Silverado 1500 Custom RWD 8-Speed Automatic 2.7L I4 Turbocharged DOHC 8-Speed Automatic, Black Cloth.Check out all these great option's Custom Convenience Package (Electric Rear-Window Defogger, EZ Lift Power Lock and Release Tailgate, LED Cargo Area Lighting, Remote Vehicle Starter System, and Theft Deterrent System (unauthorized Entry)), Custom Value Package, Dark Essentials Package (Black Name Plates and Front Black Bowtie Emblem), High Capacity Suspension Package, Preferred Equipment Group 1CX (10-Way Power Driver Seat with Lumbar, 120-Volt Bed Mounted Power Outlet, 120-Volt Interior Power Outlet, 3.5\" Monochromatic Display Driver Info Center, 40/20/40 Front Split-Bench Seat, Bluetooth® For Phone, Cloth Seat Trim, Color-Keyed Carpeting Floor Covering, Deep-Tinted Glass, Dual Rear USB Ports (charge Only), Electronic Cruise Control, Front Frame-Mounted Black Recovery Hooks, Front Rubberized Vinyl Floor Mats, HD Rear Vision Camera, Manual Tilt Wheel Steering Column, OnStar Services Capable, Power Front Windows with Driver Express Up/Down, Power Front Windows with Passenger Express Down, Power Rear Windows with Express Down, Rear 60/40 Folding Bench Seat (folds Up), Rear Rubberized-Vinyl Floor Mats, Remote Keyless Entry, SiriusXM Trial Subscription, Standard Tailgate, Teen Driver, Tire Pressure Monitoring System, and Wi-Fi Hot Spot Capable), Trailering Package (Hitch Guidance), Turbomax Blackout Package (4\" Black Round Assist Steps, Black Chrome Exhaust Tip, and Wheels: 20\" x 9\" High Gloss Black Painted Aluminum), 8-Speed Automatic, Black Cloth, 3.42 Rear Axle Ratio, 4-Wheel Disc Brakes, 6 Speakers, 6-Speaker Audio System, ABS brakes, Air Conditioning, Alloy wheels, AM/FM radio: SiriusXM, Apple CarPlay/Android Auto, Auto High-beam Headlights, Automatic Emergency Braking, Black Tailgate CHEVROLET Lettering, Brake assist, Bumpers: body-color, Compass, Delay-off headlights, Driver door bin, Driver vanity mirror, Dual front impact airbags, Dual front side impact airbags, Electronic Stability Control, Emergency communication system: OnStar, Following Distance Indicator, Forward Collision Alert, Front anti-roll bar, Front Center Armrest w/Storage, Front Pedestrian Braking, Front reading lights, Front wheel independent suspension, Fully automatic headlights, Heated door mirrors, Illuminated entry, IntelliBeam Automatic High Beam on/Off, Lane Keep Assist with Lane Departure Warning, Low tire pressure warning, Occupant sensing airbag, Outside temperature display, Overhead airbag, Overhead console, Panic alarm, Passenger door bin, Passenger vanity mirror, Power door mirrors, Power driver seat, Power steering, Power windows, Premium audio system: Chevrolet Infotainment 3, Radio data system, Radio: Chevrolet Infotainment 3 System, Rear reading lights, Rear step bumper, Rear window defroster, Remote keyless entry, Security system, Speed control, Speed-sensing steering, Split folding rear seat, Tachometer, Tilt steering wheel, Traction control, Trip computer, Variably intermittent wipers, Voltmeter, and Wheels: 20\" x 9\" Bright Silver Painted Aluminum. Features:Preferred Equipment Group 1CX|10-Way Power Driver Seat with Lumbar|Rear 60/40 Folding Bench Seat (folds Up)|Power Front Windows with Passenger Express Down|Power Rear Windows with Express Down|Deep-Tinted Glass|Remote Keyless Entry|Power Front Windows with Driver Express Up/Down|40/20/40 Front Split-Bench Seat|Color-Keyed Carpeting Floor Covering|Front Rubberized Vinyl Floor Mats|Rear Rubberized-Vinyl Floor Mats|Bluetooth® For Phone|Remote Vehicle Starter System|Electric Rear-Window Defogger|Hitch Guidance|3.42 Rear Axle Ratio|Radio: Chevrolet Infotainment 3 System|Electronic Cruise Control|120-Volt Bed Mounted Power Outlet|120-Volt Interior Power Outlet|Manual Tilt Wheel Steering Column|Wheels: 20\" x 9\" Bright Silver Painted Aluminum|Turbomax Blackout Package|Custom Convenience Package|Dark Essentials Package|Custom Value Package|Chevy Safety Assist|Standard Tailgate|EZ Lift Power Lock and Release Tailgate|Wheels: 20\" x 9\" High Gloss Black Painted Aluminum|Black Name Plates|4\" Black Round Assist Steps|Black Tailgate CHEVROLET Lettering|Front Black Bowtie Emblem|Cloth Seat Trim|Teen Driver|IntelliBeam Automatic High Beam on/Off|SiriusXM Trial Subscription|Dual Rear USB Ports (charge Only)|3.5\" Monochromatic Display Driver Info Center|OnStar Services Capable|Following Distance Indicator|Forward Collision Alert|LED Cargo Area Lighting|Lane Keep Assist with Lane Departure Warning|Automatic Emergency Braking|Tire Pressure Monitoring System|Front Pedestrian Braking|6-Speaker Audio System|Theft Deterrent System (unauthorized Entry)|HD Rear Vision Camera|Front Frame-Mounted Black Recovery Hooks|Black Chrome Exhaust Tip|Wi-Fi Hot Spot Capable|High Capacity Suspension Package|Trailering Package|4-Wheel Disc Brakes|Apple CarPlay/Android Auto|Premium audio system: Chevrolet Infotainment 3|Emergency communication system: OnStar|Auto High-beam Headlights|AM/FM radio: SiriusXM|Front Center Armrest w/Storage|Compass|Variably intermittent wipers|Trip computer|Traction control|Tilt steering wheel|Split folding rear seat|Speed-sensing steering|Speed control|Security system|Remote keyless entry|Rear window defroster|Rear step bumper|Rear reading lights|Radio data system|Power windows|Power steering|Power driver seat|Power door mirrors|Passenger vanity mirror|Passenger door bin|Panic alarm|Overhead console|Overhead airbag|Outside temperature display|Occupant sensing airbag|Low tire pressure warning|Illuminated entry|Heated door mirrors|Fully automatic headlights|Front wheel independent suspension|Front reading lights|Front anti-roll bar|Dual front side impact airbags|Dual front impact airbags|Driver vanity mirror|Driver door bin|Delay-off headlights|Bumpers: body-color|Brake assist|Alloy wheels|ABS brakes|Voltmeter|Tachometer|Electronic Stability Control|Air Conditioning|6 Speakers",
-      "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-12eea16cac185301376147f0bbcd5041.htm",
-      "slug": "2026-chevrolet-silverado-1500-custom-579202",
-      "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPADE89TZ439053",
@@ -1982,7 +1937,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-56592ddaac180d0fb6e73ed9ca4c7e5a.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-439053",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPAFE83TZ463103",
@@ -2027,7 +1982,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-d299acf2ac183327c49f3a7e037dbb46.htm",
       "slug": "2026-chevrolet-silverado-1500-high-country-463103",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK1TZ533330",
@@ -2072,7 +2027,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-3a6ffffaac18570c4725e22f2407ad35.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-533330",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK1TZ534493",
@@ -2117,7 +2072,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-3a700216ac1810359a18d23277280e37.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-534493",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK3TZ585770",
@@ -2162,7 +2117,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-5b0775c3ac184e74266d8d52831d5e80.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-585770",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK6TZ529936",
@@ -2207,7 +2162,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-3f92c4faac18448d1ceb141e647134c0.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-529936",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK6TZ574004",
@@ -2252,7 +2207,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-f9308268ac180db0f233180f53ec3586.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-574004",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKBEK8TZ574408",
@@ -2297,7 +2252,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-f930806bac180876906200f83cf1dcae.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-574408",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKDEK3TZ447268",
@@ -2342,7 +2297,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-8f6bddceac1839ba6a4280d567be6645.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-447268",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKWEK3TZ591916",
@@ -2387,7 +2342,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-5b0777ecac181099731b9f3a5cea640a.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-591916",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPKWEK5TZ591948",
@@ -2432,7 +2387,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-5b0771f5ac18037e9f76b2d24bce6eef.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-591948",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE0V1105972",
@@ -2477,7 +2432,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-97540478ac185aa9f4b085a371bd350d.htm",
       "slug": "2027-chevrolet-colorado-work-truck-105972",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE0V1119936",
@@ -2522,7 +2477,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-cfff4407ac1815e9b63cb1e9689bdf5f.htm",
       "slug": "2027-chevrolet-colorado-work-truck-119936",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE0V1140978",
@@ -2567,7 +2522,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-651e8976ac184c6d00a07508cc3e20f3.htm",
       "slug": "2027-chevrolet-colorado-work-truck-140978",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE1V1106743",
@@ -2612,7 +2567,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-97540579ac182a678e69018bd9ddaf3e.htm",
       "slug": "2027-chevrolet-colorado-work-truck-106743",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE1V1132212",
@@ -2657,7 +2612,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-41827a9fac1818ab06a348db11284118.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132212",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE3V1132163",
@@ -2702,7 +2657,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-41827cc7ac1808fcfd0c708fa0c32508.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132163",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE3V1140358",
@@ -2747,7 +2702,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-60d52e30ac18341cf98735ab2ddeba03.htm",
       "slug": "2027-chevrolet-colorado-work-truck-140358",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE3V1143289",
@@ -2792,7 +2747,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-7f18b23aac184ac9dbb1ad0d52c80839.htm",
       "slug": "2027-chevrolet-colorado-work-truck-143289",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE4V1115470",
@@ -2837,7 +2792,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-a736ae68ac18146d3def4bf3f10a7b2e.htm",
       "slug": "2027-chevrolet-colorado-work-truck-115470",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE4V1141616",
@@ -2882,7 +2837,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-6aec07fdac180d668f964fd191fef6e5.htm",
       "slug": "2027-chevrolet-colorado-work-truck-141616",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE6V1106124",
@@ -2927,7 +2882,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-97540791ac1842b5072d655b84a8d11c.htm",
       "slug": "2027-chevrolet-colorado-work-truck-106124",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE6V1132223",
@@ -2972,7 +2927,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4674bbb5ac185ef00c19f31b57d96a18.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132223",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE6V1132660",
@@ -2989,7 +2944,7 @@
       "fuelType": "Gasoline",
       "engine": "2.7L I4 Turbocharged DOHC 16V LEV3-ULEV50 350hp",
       "exteriorColor": "Summit White",
-      "interiorColor": "Jet Black",
+      "interiorColor": "Black",
       "doors": null,
       "mileage": 8,
       "availability": null,
@@ -3017,7 +2972,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4674b3d0ac1808fcfd0c708f67765b7a.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132660",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE7V1106133",
@@ -3062,7 +3017,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-97540687ac18146d3def4bf3f375e6c7.htm",
       "slug": "2027-chevrolet-colorado-work-truck-106133",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE7V1132215",
@@ -3107,7 +3062,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-41828160ac1821046063ba7c472dadc7.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132215",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE7V1140301",
@@ -3152,7 +3107,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-651e8856ac180f60b9fb6bcddf59f717.htm",
       "slug": "2027-chevrolet-colorado-work-truck-140301",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE8V1132661",
@@ -3197,7 +3152,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4674b73cac184e7426b3bdfae29561e9.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132661",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE8V1140596",
@@ -3242,7 +3197,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-651e8629ac183c0722a2cfbfa2dd43ed.htm",
       "slug": "2027-chevrolet-colorado-work-truck-140596",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEE9V1132734",
@@ -3259,7 +3214,7 @@
       "fuelType": "Gasoline",
       "engine": "2.7L I4 Turbocharged DOHC 16V LEV3-ULEV50 350hp",
       "exteriorColor": "Summit White",
-      "interiorColor": "Jet Black",
+      "interiorColor": "Black",
       "doors": null,
       "mileage": 7,
       "availability": null,
@@ -3287,7 +3242,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4674b88cac181cb2ac90ede1c22229ba.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132734",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEEXV1115473",
@@ -3332,7 +3287,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-a736b2bdac185aa9f4b085a31c66f59f.htm",
       "slug": "2027-chevrolet-colorado-work-truck-115473",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEEXV1116803",
@@ -3377,7 +3332,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-b63c8ea5ac180692d85d3f96796da7b7.htm",
       "slug": "2027-chevrolet-colorado-work-truck-116803",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEEXV1132001",
@@ -3422,7 +3377,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-41827f26ac183550ce2073fa380aaf3b.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132001",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEEXV1132662",
@@ -3467,7 +3422,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4bcc5f26ac184e8ee10f99eb92f4e9e9.htm",
       "slug": "2027-chevrolet-colorado-work-truck-132662",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK1T1335975",
@@ -3512,7 +3467,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8cd535fcac181d45cef26dcc30c9d3c3.htm",
       "slug": "2026-chevrolet-colorado-work-truck-335975",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK3T1338733",
@@ -3557,7 +3512,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8cd533a7ac180b8d3f293eb5b5eefff5.htm",
       "slug": "2026-chevrolet-colorado-work-truck-338733",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK4T1300380",
@@ -3602,7 +3557,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-c2800d44ac1809a92caa6c0763da3895.htm",
       "slug": "2026-chevrolet-colorado-work-truck-300380",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK4T1334206",
@@ -3647,7 +3602,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-fca18464ac1815078c9260331c85dc3c.htm",
       "slug": "2026-chevrolet-colorado-work-truck-334206",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK8T1335259",
@@ -3692,7 +3647,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8287f4bfac180c8aac7951cc3a7e16aa.htm",
       "slug": "2026-chevrolet-colorado-work-truck-335259",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEK9T1327851",
@@ -3737,7 +3692,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-d89589e8ac1822ed3b294cb05cfd8c14.htm",
       "slug": "2026-chevrolet-colorado-work-truck-327851",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSBEKXT1336350",
@@ -3782,7 +3737,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-b14e766aac18008ba3b048d390d21d6c.htm",
       "slug": "2026-chevrolet-colorado-work-truck-336350",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEE7V1130843",
@@ -3827,7 +3782,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-4674b1b5ac1858097af3a71e80976896.htm",
       "slug": "2027-chevrolet-colorado-lt-130843",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK0T1343426",
@@ -3872,7 +3827,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-4f0908c7ac183112485ab9164b62390a.htm",
       "slug": "2026-chevrolet-colorado-lt-343426",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK1T1268431",
@@ -3917,7 +3872,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-c133ff12ac1803025b1c582c51c2872d.htm",
       "slug": "2026-chevrolet-colorado-lt-268431",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK1T1323394",
@@ -3962,7 +3917,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-9a8fdcc0ac1849e6c966ea6ff83e0850.htm",
       "slug": "2026-chevrolet-colorado-lt-323394",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK2T1317653",
@@ -4007,7 +3962,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-52b12787ac185c308f227df7c06bb363.htm",
       "slug": "2026-chevrolet-colorado-lt-317653",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK3T1107112",
@@ -4052,7 +4007,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-23cc4639ac18501b4ea5d13e079f12a2.htm",
       "slug": "2026-chevrolet-colorado-lt-107112",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK4T1341159",
@@ -4097,7 +4052,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ffd9bac18243b21f8bafb572b7e10.htm",
       "slug": "2026-chevrolet-colorado-lt-341159",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK5T1317680",
@@ -4142,7 +4097,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-52b12e28ac1844a9f44e1f60e79745b9.htm",
       "slug": "2026-chevrolet-colorado-lt-317680",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK5T1341333",
@@ -4187,7 +4142,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ffea1ac1826944bf9e36d1fa1d9b4.htm",
       "slug": "2026-chevrolet-colorado-lt-341333",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK6T1274340",
@@ -4232,7 +4187,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-daf3f678ac185eec877513051bb65859.htm",
       "slug": "2026-chevrolet-colorado-lt-274340",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK6T1317199",
@@ -4277,7 +4232,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-6714b953ac18112af6f1abec16cd1af9.htm",
       "slug": "2026-chevrolet-colorado-lt-317199",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK7T1107260",
@@ -4322,7 +4277,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-23cc1b7cac1818a2b497fae5566da980.htm",
       "slug": "2026-chevrolet-colorado-lt-107260",
       "firstSeenAt": "2026-10-07T19:11:03.415Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK7T1295374",
@@ -4367,7 +4322,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-b344b417ac18065879bcb5eb3a67ab3f.htm",
       "slug": "2026-chevrolet-colorado-lt-295374",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK7T1340913",
@@ -4412,7 +4367,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ffa75ac18087bd46919928e2f7beb.htm",
       "slug": "2026-chevrolet-colorado-lt-340913",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK7T1341317",
@@ -4457,7 +4412,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ffb92ac18570c4725e22f5eea2c1d.htm",
       "slug": "2026-chevrolet-colorado-lt-341317",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK8T1101368",
@@ -4502,7 +4457,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2026-Chevrolet-Colorado-92079e44ac1817dfac417dcd084478c6.htm",
       "slug": "2026-chevrolet-colorado-lt-101368",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK8T1295738",
@@ -4547,7 +4502,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-b8331e17ac1809a22d742423a7e12509.htm",
       "slug": "2026-chevrolet-colorado-lt-295738",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK9T1290712",
@@ -4592,7 +4547,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-7ad2cebcac18083a2914417f4d751122.htm",
       "slug": "2026-chevrolet-colorado-lt-290712",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEK9T1341321",
@@ -4637,7 +4592,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ffca8ac180d1e7a5d21946296c89c.htm",
       "slug": "2026-chevrolet-colorado-lt-341321",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEKXT1304360",
@@ -4682,7 +4637,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-004c31c5ac185c3035c89e239fcca61b.htm",
       "slug": "2026-chevrolet-colorado-lt-304360",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPSCEKXT1342669",
@@ -4727,7 +4682,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-44bcff03ac184f76278c9caf86f7753f.htm",
       "slug": "2026-chevrolet-colorado-lt-342669",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTBEE0V1115320",
@@ -4772,7 +4727,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-a736ad56ac183d2995ca2a12eb9a7078.htm",
       "slug": "2027-chevrolet-colorado-work-truck-115320",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTBEE0V1141450",
@@ -4817,7 +4772,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-6b267f08ac180f60b9fb6bcdcd06ed21.htm",
       "slug": "2027-chevrolet-colorado-work-truck-141450",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTBEE8V1141471",
@@ -4862,7 +4817,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-6aec05b6ac184a90516c63a67afb1891.htm",
       "slug": "2027-chevrolet-colorado-work-truck-141471",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTBEK2T1340549",
@@ -4881,7 +4836,7 @@
       "exteriorColor": "Summit White",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 7,
+      "mileage": 6,
       "availability": null,
       "dealer": null,
       "sourcePrice": 34890,
@@ -4907,7 +4862,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-3a6ff98aac18570c4725e22f5f643cdb.htm",
       "slug": "2026-chevrolet-colorado-work-truck-340549",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTCEK8T1216551",
@@ -4952,7 +4907,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8d7cdd92ac1822a711278b176f5103dd.htm",
       "slug": "2026-chevrolet-colorado-lt-216551",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTCEK9T1331045",
@@ -4997,7 +4952,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-e806a146ac180e9912b4aee88d30f213.htm",
       "slug": "2026-chevrolet-colorado-lt-331045",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTDEE3V1139848",
@@ -5042,7 +4997,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-651e8a9aac18127d8549846d9f3820db.htm",
       "slug": "2027-chevrolet-colorado-z71-139848",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTDEEXV1139250",
@@ -5087,52 +5042,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-60d52d19ac184a90516c63a645967f68.htm",
       "slug": "2027-chevrolet-colorado-z71-139250",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
-    },
-    {
-      "id": "1GCPTDEK1T1337461",
-      "vin": "1GCPTDEK1T1337461",
-      "stockNumber": "T1337461",
-      "condition": "new",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "trim": "Z71",
-      "bodyStyle": "Truck",
-      "drivetrain": "4WD",
-      "transmission": "8-Speed Automatic",
-      "fuelType": "Gasoline",
-      "engine": "2.7L I4 Turbocharged DOHC 16V LEV3-ULEV50 310hp",
-      "exteriorColor": "Radiant Red",
-      "interiorColor": "Red",
-      "doors": null,
-      "mileage": 71,
-      "availability": null,
-      "dealer": null,
-      "sourcePrice": 46375,
-      "sourceMsrp": null,
-      "price": 49375,
-      "markupRate": 0,
-      "images": [
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/e552072a-b418-4d44-bd5f-d0ba94771fd0.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/27939c0c-d8c6-4475-8251-ae3f000aedbf.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/f0dcdd7f-1e89-42f3-a06d-524cad29a762.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/4f068a05-217d-4d75-b1ad-fdb0b597d465.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/6a2b3441-697b-4460-a50f-d92b4fa904bf.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/258ccb09-48fe-4447-8e31-8aa65b648297.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/66cd7116-aaac-4208-98d8-80c22678810a.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/b5466299-1e85-4b34-aa7a-f9776f70852a.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/c268f39a-a771-48fd-8eb7-14e896dbdff7.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/1c765f82-1c01-417f-bb7b-6687ade37d6c.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/41c509e8-f496-4834-a0c3-3758001010ce.jpg",
-        "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/e44fe938-d720-4b29-a06d-4f894a9d26e8.jpg"
-      ],
-      "features": [],
-      "description": "Radiant Red Tintcoat 2026 Chevrolet Colorado Z71 4WD 8-Speed Automatic 2.7L I4 Turbocharged DOHC 16V LEV3-ULEV50 310hp 4WD.Awards: * Car and Driver Editors' ChoiceCar and Driver, January 2017.Check out all these great option's Preferred Equipment Group 4Z7 (Automatic Emergency Braking, Chevy Safety Assist, Following Distance Indicator, Forward Collision Alert, Front Pedestrian and Bicyclist Braking, IntelliBeam Automatic High Beam on/Off, and Lane Keep Assist with Lane Departure Warning), Technology Package (Adaptive Cruise Control, Bose Premium 7-Speaker Audio System Feature, HD Surround Vision, and Rear Pedestrian Alert), Z71 Convenience Package III (Driver and Front Passenger Ventilated Seats, Driver Memory Settings, Driver Seatback Map Pocket, Heated Steering Wheel, Perforated Leather-Appointed Seat Trim, and Rear Center Armrest), 4WD, 1st and 2nd Row All-Weather Floor Liner, 3.42 Rear Axle Ratio, 4-Way Manual Passenger Seat Adjuster, 4-Wheel Disc Brakes, 6 Speakers, 6-Speaker Audio System Feature, 8-Way Power Driver Seat Adjuster, ABS brakes, Air Conditioning, Alloy wheels, AM/FM radio: SiriusXM with 360L, Apple CarPlay/Android Auto, Auto High-beam Headlights, Auto-dimming Rear-View mirror, Automatic temperature control, Brake assist, Bumpers: body-color, Cloth/Evotex Seat Trim, Compass, Delay-off headlights, Driver and Front Passenger Heated Seats, Driver door bin, Driver vanity mirror, Dual front impact airbags, Dual front side impact airbags, Electronic Stability Control, Emergency communication system: OnStar, Front anti-roll bar, Front Bucket Seats, Front Center Armrest, Front dual zone A/C, Front fog lights, Front Passenger Seatback Map Pocket, Front reading lights, Front wheel independent suspension, Fully automatic headlights, Heated door mirrors, Heated front seats, Illuminated entry, Low tire pressure warning, Navigation System, Occupant sensing airbag, Outside temperature display, Overhead airbag, Overhead console, Panic alarm, Passenger door bin, Passenger vanity mirror, Power door mirrors, Power Driver Lumbar Control Seat Adjuster, Power driver seat, Power Sliding Glass with Manual Shade Sunroof, Power steering, Power windows, Radio data system, Radio: 11.3\" Diagonal Advanced Color LCD Display, Rear reading lights, Rear step bumper, Rear window defroster, Remote keyless entry, Security system, SiriusXM with 360L Trial Subscription, Speed control, Speed-sensing steering, Split folding rear seat, Steering Wheel Mounted Audio Controls, Steering wheel mounted audio controls, Tachometer, Telescoping steering wheel, Tilt steering wheel, Traction control, Trip computer, Variably intermittent wipers, Wheels: 18\" x 8.5\" Android Dark Full Gloss Aluminum, and Wireless Phone Projection. Features:Preferred Equipment Group 4Z7|8-Way Power Driver Seat Adjuster|Driver Memory Settings|4-Way Manual Passenger Seat Adjuster|Power Driver Lumbar Control Seat Adjuster|Power Sliding Glass with Manual Shade Sunroof|Technology Package|Rear Center Armrest|Driver Seatback Map Pocket|Front Passenger Seatback Map Pocket|3.42 Rear Axle Ratio|Driver and Front Passenger Heated Seats|Heated Steering Wheel|Adaptive Cruise Control|Driver and Front Passenger Ventilated Seats|Perforated Leather-Appointed Seat Trim|Chevy Safety Assist|Wireless Phone Projection|Wheels: 18\" x 8.5\" Android Dark Full Gloss Aluminum|1st and 2nd Row All-Weather Floor Liner|Cloth/Evotex Seat Trim|IntelliBeam Automatic High Beam on/Off|SiriusXM with 360L Trial Subscription|Following Distance Indicator|Forward Collision Alert|Lane Keep Assist with Lane Departure Warning|Automatic Emergency Braking|Rear Pedestrian Alert|Front Pedestrian and Bicyclist Braking|6-Speaker Audio System Feature|Bose Premium 7-Speaker Audio System Feature|Radio: 11.3\" Diagonal Advanced Color LCD Display|HD Surround Vision|Steering Wheel Mounted Audio Controls|Z71 Convenience Package III|4-Wheel Disc Brakes|Apple CarPlay/Android Auto|Emergency communication system: OnStar|AM/FM radio: SiriusXM with 360L|Auto High-beam Headlights|Compass|Auto-dimming Rear-View mirror|Front beverage holders|Variably intermittent wipers|Trip computer|Traction control|Tilt steering wheel|Telescoping steering wheel|Steering wheel mounted audio controls|Split folding rear seat|Speed-sensing steering|Speed control|Security system|Remote keyless entry|Rear window defroster|Rear step bumper|Rear reading lights|Radio data system|Power windows|Power steering|Power driver seat|Power door mirrors|Passenger vanity mirror|Passenger door bin|Panic alarm|Overhead console|Overhead airbag|Outside temperature display|Occupant sensing airbag|Low tire pressure warning|Illuminated entry|Heated front seats|Heated door mirrors|Fully automatic headlights|Front wheel independent suspension|Front reading lights|Front fog lights|Front dual zone A/C|Front anti-roll bar|Dual front side impact airbags|Dual front impact airbags|Driver vanity mirror|Driver door bin|Delay-off headlights|Bumpers: body-color|Brake assist|Automatic temperature control|Alloy wheels|ABS brakes|Tachometer|Navigation System|Front Center Armrest|Front Bucket Seats|Electronic Stability Control|Air Conditioning|6 Speakers",
-      "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8cd53083ac182aa76ad6c6004ce20f02.htm",
-      "slug": "2026-chevrolet-colorado-z71-337461",
-      "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTDEK3T1308740",
@@ -5177,7 +5087,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-33ce8bd4ac185c30e41528d4c51780b7.htm",
       "slug": "2026-chevrolet-colorado-z71-308740",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTDEK4S1246473",
@@ -5222,7 +5132,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Colorado-937dda67ac1819843ebd1dda1b398179.htm",
       "slug": "2025-chevrolet-colorado-z71-246473",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTDEK6T1338539",
@@ -5267,7 +5177,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-8cd53193ac182a679cf0deedcff997c7.htm",
       "slug": "2026-chevrolet-colorado-z71-338539",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTEEE8V1132545",
@@ -5312,7 +5222,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-41828286ac183550ce2073fa0f20306a.htm",
       "slug": "2027-chevrolet-colorado-trail-boss-132545",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEE4V1107020",
@@ -5357,7 +5267,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-9754024aac185057c76f07d4efe76996.htm",
       "slug": "2027-chevrolet-colorado-zr2-107020",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEE6V1107052",
@@ -5402,7 +5312,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-9754013dac1842b5072d655bb831d999.htm",
       "slug": "2027-chevrolet-colorado-zr2-107052",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEE7V1109652",
@@ -5447,7 +5357,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Colorado-97540361ac1817dfac417dcdd5fd67d8.htm",
       "slug": "2027-chevrolet-colorado-zr2-109652",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEK4T1338860",
@@ -5492,7 +5402,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-cfff478cac1813161b84b4c033fd5e5c.htm",
       "slug": "2026-chevrolet-colorado-zr2-338860",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEK4T1339958",
@@ -5537,7 +5447,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-cfff466eac183689e79dc097ea831fc2.htm",
       "slug": "2026-chevrolet-colorado-zr2-339958",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEK9T1108196",
@@ -5582,7 +5492,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2026-Chevrolet-Colorado-da861723ac185d4ec22c0a386c17d25d.htm",
       "slug": "2026-chevrolet-colorado-zr2-108196",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPTFEK9T1340300",
@@ -5627,7 +5537,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Colorado-68c4a22bac181183f6af7e15a381b19a.htm",
       "slug": "2026-chevrolet-colorado-zr2-340300",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCPWCED2NZ126096",
@@ -5672,7 +5582,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2022-Chevrolet-Silverado-1500-LTD-3c239d44ac183550ce2073fa4dd94590.htm",
       "slug": "2022-chevrolet-silverado-1500-ltd-lt-126096",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCRCSE09DZ228938",
@@ -5717,7 +5627,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2013-Chevrolet-Silverado-1500-12ef151fac185301376147f0bad8133c.htm",
       "slug": "2013-chevrolet-silverado-1500-lt-228938",
       "firstSeenAt": "2026-11-25T22:06:14.389Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUACE83TZ481814",
@@ -5762,7 +5672,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-2e70ac3aac185a95ef3e7a70526a8ba3.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-481814",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUACE85TZ478509",
@@ -5807,7 +5717,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-1a0dab6bac180771c28b0c0e3be9baaf.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-478509",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUACE87TZ478608",
@@ -5852,7 +5762,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-1a0dada3ac181da0dd1bebc3ca9929a0.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-478608",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUDJED7PZ106801",
@@ -5896,7 +5806,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Silverado-1500-ad6fd719ac1805cabd78b9e74ca6cee5.htm",
       "slug": "2023-chevrolet-silverado-1500-high-country-106801",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUDJEL7PZ330920",
@@ -5941,7 +5851,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Silverado-1500-fe623a33ac1823d859b5afaed07f261d.htm",
       "slug": "2023-chevrolet-silverado-1500-high-country-330920",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUKDEDXTZ461690",
@@ -5986,7 +5896,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-d299b077ac1856a98c1d5bcf3406b911.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-461690",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUKDEDXTZ573177",
@@ -6031,7 +5941,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-f4425a89ac1847357ae50d61893b418b.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-573177",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUKEEL1TZ475605",
@@ -6076,7 +5986,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-1f02bbb8ac181bbdf7ea827070f43f0f.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-475605",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUKGE80SZ162745",
@@ -6120,7 +6030,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Silverado-1500-651d58f0ac181a84fc30f3b01010992f.htm",
       "slug": "2025-chevrolet-silverado-1500-ltz-162745",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUKJEL2TZ439740",
@@ -6165,7 +6075,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-6638bdc9ac1804b19b597a95de1ddd85.htm",
       "slug": "2026-chevrolet-silverado-1500-high-country-439740",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUYDED3MZ401962",
@@ -6209,7 +6119,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2021-Chevrolet-Silverado-1500-a8f17411ac183b79e2f63c224a5b21f9.htm",
       "slug": "2021-chevrolet-silverado-1500-lt-401962",
       "firstSeenAt": "2026-12-20T17:35:10.500Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCUYHEL2KZ119257",
@@ -6254,7 +6164,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2019-Chevrolet-Silverado-1500-fe5a47c1ac183dfbff3edf15f442b559.htm",
       "slug": "2019-chevrolet-silverado-1500-high-country-119257",
       "firstSeenAt": "2026-12-10T03:53:12.053Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCWGAF73V1108131",
@@ -6299,7 +6209,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Express-Cargo-63a3e3c7ac1808fa9e51b2649d6869e3.htm",
       "slug": "2027-chevrolet-express-2500-work-van-108131",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GCWGAF73V1113149",
@@ -6344,7 +6254,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Express-Cargo-8cd5370cac182aa76ad6c600de50effd.htm",
       "slug": "2027-chevrolet-express-2500-work-van-113149",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS0VJ165896",
@@ -6389,7 +6299,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-fca17cfcac1815078c926033075aca17.htm",
       "slug": "2027-chevrolet-traverse-lt-165896",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS0VJ206009",
@@ -6434,7 +6344,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-f9308371ac18071edf5d7e9b39d90fc7.htm",
       "slug": "2027-chevrolet-traverse-lt-206009",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS1VJ160660",
@@ -6479,7 +6389,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-ddbc11f6ac185fa6e5f523fca042e106.htm",
       "slug": "2027-chevrolet-traverse-lt-160660",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS1VJ213745",
@@ -6524,7 +6434,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-376d4f48ac182f0315654a81b2a7c310.htm",
       "slug": "2027-chevrolet-traverse-lt-213745",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ177158",
@@ -6569,7 +6479,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-3f92c6f1ac1823476a7eab3f16595a04.htm",
       "slug": "2027-chevrolet-traverse-lt-177158",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ179508",
@@ -6614,7 +6524,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-49de37adac184f76278c9cafc87b69b6.htm",
       "slug": "2027-chevrolet-traverse-lt-179508",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ180481",
@@ -6659,7 +6569,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-4f090695ac18073c9fe49b18adefa128.htm",
       "slug": "2027-chevrolet-traverse-lt-180481",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ195143",
@@ -6704,7 +6614,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-b14e7b92ac18124823a3f0df3d3c4750.htm",
       "slug": "2027-chevrolet-traverse-lt-195143",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ203984",
@@ -6749,7 +6659,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-eee8dc1dac18352bd711dc9c052a3eb3.htm",
       "slug": "2027-chevrolet-traverse-lt-203984",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS2VJ212992",
@@ -6794,7 +6704,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-1d3d9b42ac18071e7af4b67b84012f77.htm",
       "slug": "2027-chevrolet-traverse-lt-212992",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS3TJ274608",
@@ -6839,7 +6749,7 @@
       "sourceUrl": null,
       "slug": "2026-chevrolet-traverse-lt-274608",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS3VJ177248",
@@ -6884,7 +6794,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-3f92c5edac1823476a7eab3f4015734f.htm",
       "slug": "2027-chevrolet-traverse-lt-177248",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS3VJ182868",
@@ -6929,7 +6839,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-63a3dae8ac1855aabac68b1e413b264f.htm",
       "slug": "2027-chevrolet-traverse-lt-182868",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS3VJ216615",
@@ -6974,7 +6884,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-41827bacac185ef00c19f31b926f4721.htm",
       "slug": "2027-chevrolet-traverse-lt-216615",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS3VJ217442",
@@ -7019,7 +6929,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-4674b2c3ac184e8ee10f99ebfc466918.htm",
       "slug": "2027-chevrolet-traverse-lt-217442",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS4RJ247202",
@@ -7063,7 +6973,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Traverse-ad6fd261ac18582232194adcf5b879e8.htm",
       "slug": "2024-chevrolet-traverse-lt-247202",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS4VJ169689",
@@ -7108,7 +7018,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-16649725ac185c43e2a374ec62d09504.htm",
       "slug": "2027-chevrolet-traverse-lt-169689",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS4VJ196388",
@@ -7153,7 +7063,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-bb65cba3ac183e3cc302ee481eac52c6.htm",
       "slug": "2027-chevrolet-traverse-lt-196388",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS4VJ213674",
@@ -7198,7 +7108,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-376d5191ac185ef00c19f31b92cacce2.htm",
       "slug": "2027-chevrolet-traverse-lt-213674",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS4VJ217028",
@@ -7214,7 +7124,7 @@
       "transmission": "8-Speed Automatic",
       "fuelType": "Gasoline",
       "engine": "2.5L DOHC",
-      "exteriorColor": "Mosaic Black Metallic",
+      "exteriorColor": "Black Metallic",
       "interiorColor": "Lt Jet Black",
       "doors": null,
       "mileage": 8,
@@ -7243,7 +7153,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-4bcc5e08ac184e8ee10f99eb2099d22a.htm",
       "slug": "2027-chevrolet-traverse-lt-217028",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS5VJ216745",
@@ -7288,7 +7198,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-4674b4e5ac18037e9f76b2d2900c435f.htm",
       "slug": "2027-chevrolet-traverse-lt-216745",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS6VJ168754",
@@ -7333,7 +7243,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-166494fcac1831418a026fd3191149e0.htm",
       "slug": "2027-chevrolet-traverse-lt-168754",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS6VJ179351",
@@ -7378,7 +7288,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-44bcf929ac184ee43516cb470a218410.htm",
       "slug": "2027-chevrolet-traverse-lt-179351",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS7VJ117019",
@@ -7423,7 +7333,7 @@
       "sourceUrl": null,
       "slug": "2027-chevrolet-traverse-lt-117019",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS7VJ183828",
@@ -7468,7 +7378,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-63a3dbe2ac181f6a0691195df72a5a40.htm",
       "slug": "2027-chevrolet-traverse-lt-183828",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS8VJ158405",
@@ -7513,7 +7423,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-d8957c4cac180e99e8df5097992bc8ee.htm",
       "slug": "2027-chevrolet-traverse-lt-158405",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS8VJ179514",
@@ -7558,7 +7468,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-49de3696ac183112485ab916e78392a9.htm",
       "slug": "2027-chevrolet-traverse-lt-179514",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS9TJ390489",
@@ -7603,7 +7513,7 @@
       "sourceUrl": null,
       "slug": "2026-chevrolet-traverse-lt-390489",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS9VJ117698",
@@ -7648,7 +7558,7 @@
       "sourceUrl": null,
       "slug": "2027-chevrolet-traverse-lt-117698",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS9VJ165511",
@@ -7693,7 +7603,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-fca1822fac184802ed4b4854a8b584e3.htm",
       "slug": "2027-chevrolet-traverse-lt-165511",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS9VJ179490",
@@ -7738,7 +7648,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-49de31e9ac18461540c11b25bfb5061c.htm",
       "slug": "2027-chevrolet-traverse-lt-179490",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKS9VJ218076",
@@ -7783,7 +7693,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-4bcc5cb9ac1858097af3a71e80a5c7f3.htm",
       "slug": "2027-chevrolet-traverse-lt-218076",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKSXVJ158308",
@@ -7828,7 +7738,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-d8958595ac184b985b31168a9aa4c0d6.htm",
       "slug": "2027-chevrolet-traverse-lt-158308",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKSXVJ167512",
@@ -7873,7 +7783,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-44bcfb67ac18437bfc1e90acccc9cf11.htm",
       "slug": "2027-chevrolet-traverse-lt-167512",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERGKW1PJ251319",
@@ -7917,7 +7827,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Traverse-98a3c98eac181f936143670fdc614067.htm",
       "slug": "2023-chevrolet-traverse-lt-251319",
       "firstSeenAt": "2026-12-20T17:35:10.500Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERKKS5VJ211077",
@@ -7962,7 +7872,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-12ee9920ac18182097495ba880e2e6b9.htm",
       "slug": "2027-chevrolet-traverse-high-country-211077",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERKKS7VJ176459",
@@ -8007,7 +7917,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-3a6ff1e6ac185fd0f33972f32303ca84.htm",
       "slug": "2027-chevrolet-traverse-high-country-176459",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERLKS1VJ157556",
@@ -8052,7 +7962,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-d8959099ac183e1692c7be5945272035.htm",
       "slug": "2027-chevrolet-traverse-rs-157556",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERLKS2VJ203542",
@@ -8097,7 +8007,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-eee8dd27ac1844fa8dc98c597a5c4add.htm",
       "slug": "2027-chevrolet-traverse-rs-203542",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERLKS8VJ175911",
@@ -8142,7 +8052,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-3a6ff664ac185afede2e802ebc1966e5.htm",
       "slug": "2027-chevrolet-traverse-rs-175911",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNERLKS9VJ176968",
@@ -8187,7 +8097,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-3a700111ac1810359a18d23236246e21.htm",
       "slug": "2027-chevrolet-traverse-rs-176968",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKS0VJ209825",
@@ -8232,7 +8142,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-12ee9f16ac185301376147f034cc8f64.htm",
       "slug": "2027-chevrolet-traverse-z71-209825",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKS2VJ213035",
@@ -8277,7 +8187,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-1d3d9a1fac183d355ba5ea3e94afcdd8.htm",
       "slug": "2027-chevrolet-traverse-z71-213035",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKS4VJ173721",
@@ -8322,7 +8232,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-25d4f61eac18150404e3bc89f083d676.htm",
       "slug": "2027-chevrolet-traverse-z71-173721",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKS5VJ156653",
@@ -8367,7 +8277,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-d895a2e5ac18230d1f9b854fbe44ae39.htm",
       "slug": "2027-chevrolet-traverse-z71-156653",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKS9VJ170295",
@@ -8412,7 +8322,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-166493bdac18250c48c621df2e62e74b.htm",
       "slug": "2027-chevrolet-traverse-z71-170295",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVJKSXVJ166241",
@@ -8457,7 +8367,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-bb65ca92ac18008bfdf0f152f4ca92ae.htm",
       "slug": "2027-chevrolet-traverse-z71-166241",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVKKS4VJ212796",
@@ -8502,7 +8412,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Traverse-1d3d988aac18397968705373c539dfd7.htm",
       "slug": "2027-chevrolet-traverse-high-country-212796",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNEVLKS6RJ212276",
@@ -8547,7 +8457,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Traverse-d37019f3ac185fa6e5f523fcdbd06c4f.htm",
       "slug": "2024-chevrolet-traverse-rs-212276",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5CKD5TR450231",
@@ -8592,7 +8502,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-fb2552a7ac18301032f4f995e9a1cca6.htm",
       "slug": "2026-chevrolet-suburban-lt-450231",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5EKD6TR450508",
@@ -8637,7 +8547,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-f5fed7baac183894c9dd0fae55aaf237.htm",
       "slug": "2026-chevrolet-suburban-rst-450508",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FKD0TR354508",
@@ -8682,7 +8592,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-215b2f40ac1807a071b3d78d8745c202.htm",
       "slug": "2026-chevrolet-suburban-premier-354508",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FKD5VR143467",
@@ -8727,7 +8637,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-5eea3774ac185d858c2a8087b01cd342.htm",
       "slug": "2027-chevrolet-suburban-premier-143467",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FKD9TR472265",
@@ -8772,7 +8682,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-62262347ac182113dd76063de9cd295d.htm",
       "slug": "2026-chevrolet-suburban-premier-472265",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FKD9TR472377",
@@ -8817,7 +8727,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-62261d44ac182022507f28bf29e9d4ad.htm",
       "slug": "2026-chevrolet-suburban-premier-472377",
       "firstSeenAt": "2026-09-30T21:49:45.081Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FKD9VR119009",
@@ -8862,7 +8772,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-d8959d77ac18230d1f9b854fa775f617.htm",
       "slug": "2027-chevrolet-suburban-premier-119009",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5FRD9SR409316",
@@ -8907,7 +8817,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-7c58ecd6ac182ff5053b2af1d6710785.htm",
       "slug": "2025-chevrolet-suburban-premier-409316",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5GKL8TR450707",
@@ -8952,7 +8862,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-f63aa9e5ac180512e887ce9cb1975a5f.htm",
       "slug": "2026-chevrolet-suburban-high-country-450707",
       "firstSeenAt": "2026-10-06T18:44:43.036Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5GKLXTR376920",
@@ -8997,7 +8907,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-8db45eb0ac183919421268d74d5ab43c.htm",
       "slug": "2026-chevrolet-suburban-high-country-376920",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5MKD1TR464164",
@@ -9042,7 +8952,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-2e70af6eac183e12886ddde56d79f0a9.htm",
       "slug": "2026-chevrolet-tahoe-ls-464164",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5MKD5VR105998",
@@ -9087,7 +8997,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-95a0af38ac183203311d4ef298a5f1d4.htm",
       "slug": "2027-chevrolet-tahoe-ls-105998",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5NKD2VR141931",
@@ -9132,7 +9042,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-3f92c7deac183b9e3b05c5eef6d38e45.htm",
       "slug": "2027-chevrolet-tahoe-lt-141931",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD1VR102083",
@@ -9177,7 +9087,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-907e029fac180edff824bb3b8faa3232.htm",
       "slug": "2027-chevrolet-tahoe-premier-102083",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD3VR107186",
@@ -9222,7 +9132,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-9a8fd775ac1851979897d8869801e974.htm",
       "slug": "2027-chevrolet-tahoe-premier-107186",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD4TR360739",
@@ -9267,7 +9177,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-2ba4c1a8ac18535243d143727f5b8fba.htm",
       "slug": "2026-chevrolet-tahoe-premier-360739",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD5TR105646",
@@ -9312,7 +9222,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-a7b2a1dfac185b54f99274c2cfae77af.htm",
       "slug": "2026-chevrolet-tahoe-premier-105646",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD6TR113237",
@@ -9357,7 +9267,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-a28f3a62ac18383f9fb5848f667f8382.htm",
       "slug": "2026-chevrolet-tahoe-premier-113237",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD6VR115900",
@@ -9402,7 +9312,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-ce0f4560ac185bc0410e180b7763d3e6.htm",
       "slug": "2027-chevrolet-tahoe-premier-115900",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKD8VR106826",
@@ -9447,7 +9357,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-9a8fd664ac1849e6c966ea6fcecbf775.htm",
       "slug": "2027-chevrolet-tahoe-premier-106826",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKL2TR464153",
@@ -9492,7 +9402,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-33ce885eac181da0dd1bebc32ad0f8ac.htm",
       "slug": "2026-chevrolet-tahoe-premier-464153",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKL2TR464878",
@@ -9511,7 +9421,7 @@
       "exteriorColor": "Sterling Gray Metallic",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 6,
+      "mileage": 8,
       "availability": null,
       "dealer": null,
       "sourcePrice": 78870,
@@ -9537,7 +9447,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-33ce8ab8ac180b4132bfb57139c924b3.htm",
       "slug": "2026-chevrolet-tahoe-premier-464878",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKL3TR452111",
@@ -9582,7 +9492,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-fb25455fac185c3035c89e23dec6ea4b.htm",
       "slug": "2026-chevrolet-tahoe-premier-452111",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKL3TR453680",
@@ -9627,7 +9537,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-004c3323ac18003fe20877a2615cbf82.htm",
       "slug": "2026-chevrolet-tahoe-premier-453680",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SKL6TR461238",
@@ -9672,7 +9582,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-33ce8966ac18090da9ed9f9da11df276.htm",
       "slug": "2026-chevrolet-tahoe-premier-461238",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5SRL2SR176234",
@@ -9717,7 +9627,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Tahoe-a93035ceac1833326061e30c63db4295.htm",
       "slug": "2025-chevrolet-tahoe-premier-176234",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5TKL1TR348187",
@@ -9762,7 +9672,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-fd842e6eac1828a5147488390c65d78c.htm",
       "slug": "2026-chevrolet-tahoe-high-country-348187",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS5TKL8TR450439",
@@ -9807,7 +9717,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-fb254e67ac18341fab2e75cb4aa16905.htm",
       "slug": "2026-chevrolet-tahoe-high-country-450439",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6BKD7VR116373",
@@ -9852,7 +9762,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-ce0f4aa7ac181a98f5666e531a8b0fae.htm",
       "slug": "2027-chevrolet-suburban-ls-116373",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6BKD9VR118190",
@@ -9897,7 +9807,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-d895a0c7ac180e99e8df5097e2156788.htm",
       "slug": "2027-chevrolet-suburban-ls-118190",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6CKD9TR430366",
@@ -9942,7 +9852,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-9e722501ac184121ce021fae6b67f87b.htm",
       "slug": "2026-chevrolet-suburban-lt-430366",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6ERL6SR205961",
@@ -9987,7 +9897,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-a40c0545ac1837f53f8606c6ae4c5c15.htm",
       "slug": "2025-chevrolet-suburban-rst-205961",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FKD4TR372510",
@@ -10032,7 +9942,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-73f42b4bac185c10b24baea3c8ae2493.htm",
       "slug": "2026-chevrolet-suburban-premier-372510",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FKD9TR452093",
@@ -10077,7 +9987,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-f5fedda0ac180706beba79988bb8837b.htm",
       "slug": "2026-chevrolet-suburban-premier-452093",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FKD9VR124370",
@@ -10122,7 +10032,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-f2527792ac1836729783b12429514ee0.htm",
       "slug": "2027-chevrolet-suburban-premier-124370",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FKDXTR371958",
@@ -10167,7 +10077,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-73f42d71ac1808e420067eb1879a3cc4.htm",
       "slug": "2026-chevrolet-suburban-premier-371958",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FKL7TR451905",
@@ -10212,7 +10122,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-f5fedc70ac180936a0a72ed879ea118d.htm",
       "slug": "2026-chevrolet-suburban-premier-451905",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FRD5SR311347",
@@ -10257,7 +10167,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Suburban-6b604fa4ac1824b1018118ba7c7068fe.htm",
       "slug": "2025-chevrolet-suburban-premier-311347",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FRD5SR363254",
@@ -10302,7 +10212,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-9cb7d361ac181a3dcd6e49c36847a37f.htm",
       "slug": "2025-chevrolet-suburban-premier-363254",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FRDXSR411489",
@@ -10347,7 +10257,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-629974f0ac182ff5053b2af17a9e0570.htm",
       "slug": "2025-chevrolet-suburban-premier-411489",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FRL0SR379207",
@@ -10392,7 +10302,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-51a51b8eac183dd22c32649ecf56084c.htm",
       "slug": "2025-chevrolet-suburban-premier-379207",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6FRL5SR256017",
@@ -10437,7 +10347,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Suburban-629973c8ac1857715e05f4fd73a4349b.htm",
       "slug": "2025-chevrolet-suburban-premier-256017",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6GKL3TR455214",
@@ -10482,7 +10392,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-1a0dac91ac181fb201976db0fce300e0.htm",
       "slug": "2026-chevrolet-suburban-high-country-455214",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6GKL3VR123003",
@@ -10527,7 +10437,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Suburban-f2527358ac18102d29ca7f4b9a93bc4b.htm",
       "slug": "2027-chevrolet-suburban-high-country-123003",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6GKL5TR141435",
@@ -10572,7 +10482,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Suburban-c4722f4cac18162841248f68053f258c.htm",
       "slug": "2026-chevrolet-suburban-high-country-141435",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6GRL2SR266574",
@@ -10617,7 +10527,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Suburban-93b1eb39ac18453d374d040560074b10.htm",
       "slug": "2025-chevrolet-suburban-high-country-266574",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6GRL7SR159908",
@@ -10662,7 +10572,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Suburban-b4897dc8ac1812d29292c3deb6d60359.htm",
       "slug": "2025-chevrolet-suburban-high-country-159908",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6MKD3TR253738",
@@ -10707,7 +10617,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-3856a5d5ac18160793fbd89082ae2946.htm",
       "slug": "2026-chevrolet-tahoe-ls-253738",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6MKD3VR105978",
@@ -10752,7 +10662,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-95a0b149ac180452357e7dbbf7f63722.htm",
       "slug": "2027-chevrolet-tahoe-ls-105978",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6NKD0VR117754",
@@ -10797,7 +10707,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-d8957d57ac183e1692c7be594310254b.htm",
       "slug": "2027-chevrolet-tahoe-lt-117754",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6SK89TR449612",
@@ -10842,7 +10752,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-fb2548ffac18003fe20877a2d617fd5b.htm",
       "slug": "2026-chevrolet-tahoe-premier-449612",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6SKD0VR101925",
@@ -10887,7 +10797,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-907e03cfac1849e6c966ea6f90db15e3.htm",
       "slug": "2027-chevrolet-tahoe-premier-101925",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6SKD7VR104773",
@@ -10932,7 +10842,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-907dfa47ac180452357e7dbb2fcd76de.htm",
       "slug": "2027-chevrolet-tahoe-premier-104773",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6SKD7VR106281",
@@ -10977,7 +10887,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-cfff48b3ac1852839bb3a6f8849065f1.htm",
       "slug": "2027-chevrolet-tahoe-premier-106281",
       "firstSeenAt": "2026-12-22T19:46:56.779Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6SRL3SR371255",
@@ -11022,7 +10932,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Tahoe-7d07a449ac184139e850d70d6c51371f.htm",
       "slug": "2025-chevrolet-tahoe-premier-371255",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKL1VR120674",
@@ -11067,7 +10977,7 @@
       "sourceUrl": null,
       "slug": "2027-chevrolet-tahoe-high-country-120674",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKL1VR123610",
@@ -11112,7 +11022,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-f2527ab3ac184161c3469b75bcac4649.htm",
       "slug": "2027-chevrolet-tahoe-high-country-123610",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKL4TR417029",
@@ -11157,7 +11067,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-5b7e5525ac180898774eb9b5c1142b54.htm",
       "slug": "2026-chevrolet-tahoe-high-country-417029",
       "firstSeenAt": "2026-09-30T21:49:45.081Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKL6VR105572",
@@ -11202,7 +11112,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-9a8fddefac185bc6fc1af9b5756737a3.htm",
       "slug": "2027-chevrolet-tahoe-high-country-105572",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKL8TR333246",
@@ -11247,7 +11157,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Tahoe-bf7f35b7ac184c418849c2b5496a498b.htm",
       "slug": "2026-chevrolet-tahoe-high-country-333246",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNS6TKLXVR105557",
@@ -11292,7 +11202,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Tahoe-9a8fe032ac1811a5b94575c6713cfa68.htm",
       "slug": "2027-chevrolet-tahoe-high-country-105557",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNSKFKD3NR199495",
@@ -11337,7 +11247,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2022-Chevrolet-Suburban-dfb07795ac180d900968ba8ef988adf9.htm",
       "slug": "2022-chevrolet-suburban-premier-199495",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNSKPKL5PR390934",
@@ -11382,7 +11292,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Tahoe-eda24d00ac18028b91c6a7b6bd7fe53e.htm",
       "slug": "2023-chevrolet-tahoe-z71-390934",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GNSKRKL7PR542529",
@@ -11427,7 +11337,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Tahoe-8cd4f516ac181fee05513646dee2fc5f.htm",
       "slug": "2023-chevrolet-tahoe-rst-542529",
       "firstSeenAt": "2026-10-28T18:37:35.159Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1GTP9EEL2LZ346393",
@@ -11472,7 +11382,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/GMC/2020-GMC-Sierra-1500-651d5a1cac18127d8549846d8053c94e.htm",
       "slug": "2020-gmc-sierra-1500-at4-346393",
       "firstSeenAt": "2026-12-10T03:53:12.053Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1N6AA1EKXHN541408",
@@ -11491,7 +11401,7 @@
       "exteriorColor": "Glacier White",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 87257,
+      "mileage": 87364,
       "availability": null,
       "dealer": null,
       "sourcePrice": 17980,
@@ -11517,7 +11427,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Nissan/2017-Nissan-Titan-f8fb69b6ac180876906200f801174f97.htm",
       "slug": "2017-nissan-titan-s-541408",
       "firstSeenAt": "2026-11-15T19:13:19.498Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1N6AD0EV6DN722480",
@@ -11553,7 +11463,7 @@
       "sourceUrl": null,
       "slug": "2013-nissan-frontier-s-722480",
       "firstSeenAt": "2026-12-27T18:19:33.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "1N6BD0CT1HN713116",
@@ -11588,7 +11498,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Nissan/2017-Nissan-Frontier-ad6fcbe3ac180fc1bd509633a3243636.htm",
       "slug": "2017-nissan-frontier-s-713116",
       "firstSeenAt": "2026-12-24T19:21:24.786Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2C3CDXHG5PH591710",
@@ -11633,7 +11543,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Dodge/2023-Dodge-Charger-cadb55b2ac181c475a3a21a44948f82b.htm",
       "slug": "2023-dodge-charger-gt-591710",
       "firstSeenAt": "2026-11-11T19:58:03.154Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC1KNEY5T1252622",
@@ -11678,7 +11588,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-92d3b8a3ac182386efd5c87692116ff7.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-252622",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4AMEY6T1203343",
@@ -11723,7 +11633,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-6ecd5d38ac185f04cd770b9f227aba4c.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-203343",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KME71T1234083",
@@ -11768,7 +11678,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-b4881054ac1851979897d88653ca8e4b.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-234083",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KME72T1240927",
@@ -11813,7 +11723,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-d8958346ac181a98f5666e53ad780f0e.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-240927",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KMEY4T1204259",
@@ -11858,7 +11768,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-78e549bcac182edcb3e07e9629375063.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-204259",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KMEY5T1200270",
@@ -11903,7 +11813,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-2ba4ba3dac183f2ca9d7d4814ce153e1.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-200270",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KMEYXT1253465",
@@ -11948,7 +11858,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-cadbe7d9ac18575ebb91a10672785282.htm",
       "slug": "2026-chevrolet-silverado-2500hd-custom-253465",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KNE71S1184046",
@@ -11993,7 +11903,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Silverado-2500-HD-85590248ac183734b94f3a4a3e893a45.htm",
       "slug": "2025-chevrolet-silverado-2500hd-lt-184046",
       "firstSeenAt": "2026-10-02T10:01:14.520Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KNE75T1241334",
@@ -12038,7 +11948,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-e806a39fac1822ed3b294cb03cc60794.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-241334",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KNE75T1254035",
@@ -12057,7 +11967,7 @@
       "exteriorColor": "Summit White",
       "interiorColor": "Black",
       "doors": null,
-      "mileage": 7,
+      "mileage": 13,
       "availability": null,
       "dealer": null,
       "sourcePrice": 61220,
@@ -12083,7 +11993,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-b14e77a6ac184ff93544a5a31d1da765.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-254035",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KNEY2T1246547",
@@ -12128,7 +12038,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-44bcfa44ac183d94e68865da1cd5ad91.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-246547",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KNEY5T1141131",
@@ -12173,7 +12083,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-a678ce3dac180732d0125ed4276ff34d.htm",
       "slug": "2026-chevrolet-silverado-2500hd-lt-141131",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KPE70T1233783",
@@ -12218,7 +12128,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-7684a745ac180e99be2ff67d762138c4.htm",
       "slug": "2026-chevrolet-silverado-2500hd-ltz-233783",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KPEY2S1215938",
@@ -12263,7 +12173,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Silverado-2500-HD-51a51f66ac180995da141b64e981bdfe.htm",
       "slug": "2025-chevrolet-silverado-2500hd-ltz-215938",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KREY3T1203066",
@@ -12308,7 +12218,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-8db45b96ac182108bf40a726abbb944a.htm",
       "slug": "2026-chevrolet-silverado-2500hd-high-country-203066",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4KREYXT1201718",
@@ -12353,7 +12263,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-2500-HD-54d62c15ac18449e036c6424deaa3f9e.htm",
       "slug": "2026-chevrolet-silverado-2500hd-high-country-201718",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4YME76R1194249",
@@ -12398,7 +12308,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Silverado-2500-HD-67158202ac184bccd6d58c5bf3ed98b7.htm",
       "slug": "2024-chevrolet-silverado-2500hd-custom-194249",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GC4YPEY0N1219943",
@@ -12443,7 +12353,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2022-Chevrolet-Silverado-2500-HD-93ececa8ac184d2b5dd6c1628aa69308.htm",
       "slug": "2022-chevrolet-silverado-2500hd-ltz-219943",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUDEED5R1206074",
@@ -12487,7 +12397,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2024-Chevrolet-Silverado-1500-a3286505ac18439c9c4970964435eb7e.htm",
       "slug": "2024-chevrolet-silverado-1500-rst-206074",
       "firstSeenAt": "2026-12-20T17:35:10.500Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED1T1191712",
@@ -12532,7 +12442,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-bf7f36d7ac1845457ae37be8f09e568e.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-191712",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED2T1214107",
@@ -12577,7 +12487,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-094f4458ac1848577d092645b9629572.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-214107",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED2T1260746",
@@ -12622,7 +12532,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-0d964d5cac1833895cdec72c592fa876.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-260746",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED2T1260889",
@@ -12667,7 +12577,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-18196d45ac185301376147f0dfebd6a8.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-260889",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED7T1261018",
@@ -12712,7 +12622,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-18196fa2ac1836d23d9c392fdaad7aa1.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-261018",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED7T1261097",
@@ -12757,7 +12667,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-181970b2ac182e99cb23db7b06cb5bad.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-261097",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKDED9T1261344",
@@ -12802,7 +12712,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-181971dcac1826dfae6692d9c2960392.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-261344",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GCUKEED0T1262288",
@@ -12847,7 +12757,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-22610409ac1839798bf2ea2392c589de.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-262288",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "2GNAXHEV8M6116411",
@@ -12892,7 +12802,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2021-Chevrolet-Equinox-4b971602ac184e8ee10f99ebd112409f.htm",
       "slug": "2021-chevrolet-equinox-ls-116411",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3C6UR5CL4JG418835",
@@ -12936,7 +12846,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Ram/2018-Ram-2500-12ef19b7ac1847f9f6c36756fa8ee179.htm",
       "slug": "2018-ram-2500-tradesman-418835",
       "firstSeenAt": "2026-11-25T22:06:14.389Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCPDBEK2PG119831",
@@ -12981,7 +12891,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Silverado-1500-82874a2aac1855383c0fb212714f916f.htm",
       "slug": "2023-chevrolet-silverado-1500-custom-119831",
       "firstSeenAt": "2026-10-28T18:37:35.159Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCPWCED1LG277167",
@@ -13026,7 +12936,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2020-Chevrolet-Silverado-1500-181aa32bac1842a5186eca400e861a2b.htm",
       "slug": "2020-chevrolet-silverado-1500-lt-277167",
       "firstSeenAt": "2026-11-25T22:06:14.389Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUDFEL0NG598265",
@@ -13070,7 +12980,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2022-Chevrolet-Silverado-1500-ad6fd4d1ac18453d374d0405a9a1c5fb.htm",
       "slug": "2022-chevrolet-silverado-1500-lt-trail-boss-598265",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKCE85SG234144",
@@ -13115,7 +13025,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2025-Chevrolet-Silverado-1500-4b971719ac183410e003442ae177f499.htm",
       "slug": "2025-chevrolet-silverado-1500-custom-trail-boss-234144",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKCED9TG483500",
@@ -13160,7 +13070,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-054047d5ac185184d8a067b1a2651105.htm",
       "slug": "2026-chevrolet-silverado-1500-custom-trail-boss-483500",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKDE83TG515530",
@@ -13205,7 +13115,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-b4881290ac182917f2b474941f23afe9.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-515530",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKDE84TG515603",
@@ -13250,7 +13160,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-b4881396ac183203d1d9fe25e9b5bee0.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-515603",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKDE85TG515240",
@@ -13295,7 +13205,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-d8958f93ac1811ad7a6dbabbccf94a6c.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-515240",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKDE86TG515179",
@@ -13340,7 +13250,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-a512c3c1ac1817c99dfd0f5cce287ef9.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-515179",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKEELXTG319899",
@@ -13385,7 +13295,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-2503438eac1823e7f450582953b6582a.htm",
       "slug": "2026-chevrolet-silverado-1500-rst-319899",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKFE80TG431970",
@@ -13430,7 +13340,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-3cce36c0ac182381677b0ba9119e699c.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-trail-boss-431970",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKFEL3TG314291",
@@ -13475,7 +13385,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-738e65c0ac182ff5053b2af11c3c5852.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-trail-boss-314291",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKFEL3TG442840",
@@ -13520,7 +13430,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-56592b2aac182381677b0ba93de80bbf.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-trail-boss-442840",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKFEL5TG506621",
@@ -13565,7 +13475,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-71982596ac1859f7ab7450adbdd2da74.htm",
       "slug": "2026-chevrolet-silverado-1500-lt-trail-boss-506621",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKHEL3TG476482",
@@ -13610,7 +13520,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-fb2547b4ac18490df7541314c8edde0f.htm",
       "slug": "2026-chevrolet-silverado-1500-zr2-476482",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKHEL5TG318063",
@@ -13655,7 +13565,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-25a58239ac185bde89873740289f403d.htm",
       "slug": "2026-chevrolet-silverado-1500-zr2-318063",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKJE83TG497271",
@@ -13700,7 +13610,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-3a6ff878ac1835231353a5d4b2f9d531.htm",
       "slug": "2026-chevrolet-silverado-1500-high-country-497271",
       "firstSeenAt": "2026-11-13T20:15:29.419Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKJE86TG497152",
@@ -13745,7 +13655,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Silverado-1500-1f02be05ac1840bc3dde7e439e0a1de5.htm",
       "slug": "2026-chevrolet-silverado-1500-high-country-497152",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GCUKREC4GG329700",
@@ -13790,7 +13700,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2016-Chevrolet-Silverado-1500-181aa467ac185301376147f00e9c99ec.htm",
       "slug": "2016-chevrolet-silverado-1500-lt-329700",
       "firstSeenAt": "2026-11-25T22:06:14.389Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GN7DMRP9VS119568",
@@ -13835,7 +13745,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-EV-eee8e058ac1856ab35d6b687190da56d.htm",
       "slug": "2027-chevrolet-equinox-ev-lt-119568",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG0VL250516",
@@ -13880,7 +13790,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-63a3e4c1ac183997d14880285c61500d.htm",
       "slug": "2027-chevrolet-equinox-lt-250516",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG1VL180282",
@@ -13925,7 +13835,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-9a8fdb9cac183203311d4ef211089cb3.htm",
       "slug": "2027-chevrolet-equinox-lt-180282",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG2VL180761",
@@ -13970,7 +13880,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-3a6ff415ac1826944bf9e36d408c74ea.htm",
       "slug": "2027-chevrolet-equinox-lt-180761",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG3VL180283",
@@ -14015,7 +13925,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-8d43c05cac185ca9e7e2cb7f18b9d65d.htm",
       "slug": "2027-chevrolet-equinox-lt-180283",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG3VL185676",
@@ -14060,7 +13970,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-62261877ac183e4132cdba36b033b0ec.htm",
       "slug": "2027-chevrolet-equinox-lt-185676",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG3VL209040",
@@ -14105,7 +14015,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-aadf76c9ac184088ef41bc979ca56143.htm",
       "slug": "2027-chevrolet-equinox-lt-209040",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG3VL251207",
@@ -14150,7 +14060,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-6dec42cfac180c02c60003947ab2ec47.htm",
       "slug": "2027-chevrolet-equinox-lt-251207",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG5VL249555",
@@ -14195,7 +14105,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-63a3dcc3ac183997d1488028aff68e6e.htm",
       "slug": "2027-chevrolet-equinox-lt-249555",
       "firstSeenAt": "2026-12-06T21:03:21.355Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG8VL225525",
@@ -14240,7 +14150,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-59534fc8ac181d985beb2c36a026f5ab.htm",
       "slug": "2027-chevrolet-equinox-lt-225525",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG8VL251218",
@@ -14285,7 +14195,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-7d9486e5ac18580b14c5a8bcf7457c49.htm",
       "slug": "2027-chevrolet-equinox-lt-251218",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG9VL184757",
@@ -14330,7 +14240,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-907dff7dac182c22af3c57ca7602b658.htm",
       "slug": "2027-chevrolet-equinox-lt-184757",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEG9VL208765",
@@ -14375,7 +14285,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-b4880ca2ac1811a58638d0734b36ec17.htm",
       "slug": "2027-chevrolet-equinox-lt-208765",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEGXVL227177",
@@ -14420,7 +14330,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-c089e8bfac183e3cc302ee4850ca1d1b.htm",
       "slug": "2027-chevrolet-equinox-lt-227177",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARHEGXVL249552",
@@ -14465,7 +14375,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-59534eb3ac185f1b1fc6d533f264266c.htm",
       "slug": "2027-chevrolet-equinox-lt-249552",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARKEG1VL249811",
@@ -14510,7 +14420,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-92684198ac185aa9f4b085a36ac69e4f.htm",
       "slug": "2027-chevrolet-equinox-activ-249811",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARKEG5VL247107",
@@ -14555,7 +14465,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-92d3b9b7ac182a678e69018b0145e68a.htm",
       "slug": "2027-chevrolet-equinox-activ-247107",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARKEG7VL199481",
@@ -14600,7 +14510,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-110961d5ac183bd6400d388ce2b119e9.htm",
       "slug": "2027-chevrolet-equinox-activ-199481",
       "firstSeenAt": "2026-11-03T19:56:14.009Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARKEGXVL198888",
@@ -14645,7 +14555,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-8d43c96fac1813b262e6ac10b8948b49.htm",
       "slug": "2027-chevrolet-equinox-activ-198888",
       "firstSeenAt": "2026-09-30T21:49:45.081Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARKEGXVL230433",
@@ -14690,7 +14600,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-25d4f987ac185f3ac5185ec4ea424e40.htm",
       "slug": "2027-chevrolet-equinox-activ-230433",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG1VL253928",
@@ -14735,7 +14645,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-7d9485d9ac181f3d0fc7ccd9a40ec6f5.htm",
       "slug": "2027-chevrolet-equinox-rs-253928",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG4VL229980",
@@ -14780,7 +14690,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-59534c4bac1837b48b683b1c0a022909.htm",
       "slug": "2027-chevrolet-equinox-rs-229980",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG4VL230093",
@@ -14825,7 +14735,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-a736b19dac18146d3def4bf3130816a8.htm",
       "slug": "2027-chevrolet-equinox-rs-230093",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG4VL253695",
@@ -14870,7 +14780,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-6dec41c2ac18580bd9dc5bbeb7b26504.htm",
       "slug": "2027-chevrolet-equinox-rs-253695",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG5VL230717",
@@ -14915,7 +14825,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-5eea39bcac185d858c2a80873726ce70.htm",
       "slug": "2027-chevrolet-equinox-rs-230717",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG7VL257188",
@@ -14960,7 +14870,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-7d94847eac181183f6af7e158aeea934.htm",
       "slug": "2027-chevrolet-equinox-rs-257188",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG7VL273505",
@@ -15005,7 +14915,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-c5b3329eac18108e2810c16171552d0b.htm",
       "slug": "2027-chevrolet-equinox-rs-273505",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG9VL252218",
@@ -15050,7 +14960,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-6dec40cdac1853f68714c45522a6ada2.htm",
       "slug": "2027-chevrolet-equinox-rs-252218",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEG9VL274512",
@@ -15095,7 +15005,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-f9308157ac18263964378ffe9a13776b.htm",
       "slug": "2027-chevrolet-equinox-rs-274512",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNARLEGXVL256102",
@@ -15140,7 +15050,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2027-Chevrolet-Equinox-7d948a3aac1855aa99cc24c31a5b4bc0.htm",
       "slug": "2027-chevrolet-equinox-rs-256102",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNAXSEG4TL383005",
@@ -15185,7 +15095,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2026-Chevrolet-Equinox-df750cbaac18061cf5be9d53c782dbf0.htm",
       "slug": "2026-chevrolet-equinox-activ-383005",
       "firstSeenAt": "2026-11-14T18:37:36.430Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBCR43TS197602",
@@ -15230,7 +15140,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-af2aaf0aac1804415d9b37e092ecd986.htm",
       "slug": "2026-chevrolet-blazer-lt-197602",
       "firstSeenAt": "2026-10-23T17:40:00.304Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBCR47TS201828",
@@ -15275,7 +15185,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-e9fb35afac181c5df25549c195070000.htm",
       "slug": "2026-chevrolet-blazer-lt-201828",
       "firstSeenAt": "2026-12-11T06:20:52.608Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBCR49TS199869",
@@ -15320,7 +15230,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-d8958e6cac1804e508f25d875c2aaba2.htm",
       "slug": "2026-chevrolet-blazer-lt-199869",
       "firstSeenAt": "2026-10-29T18:46:36.227Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBCR4XSS225409",
@@ -15365,7 +15275,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2025-Chevrolet-Blazer-b303754bac180692e96b77209ebc7c2b.htm",
       "slug": "2025-chevrolet-blazer-lt-225409",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBCR4XTS200771",
@@ -15410,7 +15320,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-ac296a61ac18146d3def4bf3b308e86d.htm",
       "slug": "2026-chevrolet-blazer-lt-200771",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBDR46TS199916",
@@ -15455,7 +15365,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-d8958c10ac18317c333ce9bd41213618.htm",
       "slug": "2026-chevrolet-blazer-lt-199916",
       "firstSeenAt": "2026-10-13T19:43:16.829Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBER48TS197803",
@@ -15500,7 +15410,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Blazer-62261e4aac182022507f28bf1bcbb653.htm",
       "slug": "2026-chevrolet-blazer-rs-197803",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GNKBHRS0MS585710",
@@ -15535,7 +15445,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2021-Chevrolet-Blazer-ad6fcd43ac184eb720e623dc754a952d.htm",
       "slug": "2021-chevrolet-blazer-lt-585710",
       "firstSeenAt": "2026-12-24T19:21:24.786Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3GTU2VEC7EG361742",
@@ -15579,7 +15489,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/GMC/2014-GMC-Sierra-1500-ad6fd39dac181ba02dc05d2c4723f6ac.htm",
       "slug": "2014-gmc-sierra-1500-slt-361742",
       "firstSeenAt": "2026-12-25T19:09:52.586Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3KPFW4DE1TE333146",
@@ -15623,7 +15533,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Kia/2026-Kia-K4-ad6fd5f9ac1802f7ef272f27b353dfba.htm",
       "slug": "2026-kia-k4-gt-line-333146",
       "firstSeenAt": "2026-12-20T17:35:10.500Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3TMDZ5BN1NM128927",
@@ -15668,7 +15578,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2022-Toyota-Tacoma-4WD-20f683b6ac18265cf4ccf20091a1f4c1.htm",
       "slug": "2022-toyota-tacoma-trd-sport-128927",
       "firstSeenAt": "2026-10-09T18:37:43.053Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "3VVEX7B22PM366348",
@@ -15713,7 +15623,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Volkswagen/2023-Volkswagen-Taos-7f169270ac184ac9dbb1ad0d3bd4b402.htm",
       "slug": "2023-volkswagen-taos-1-5t-se-366348",
       "firstSeenAt": "2026-12-16T06:18:13.955Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "4S4BTAPC5P3214234",
@@ -15758,7 +15668,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Subaru/2023-Subaru-Outback-9492b555ac1851c1f80656ff03a9ab32.htm",
       "slug": "2023-subaru-outback-touring-214234",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "4T1BF1FK7HU406167",
@@ -15794,7 +15704,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2017-Toyota-Camry-ad6fcff3ac180a6739c1121a2b69b823.htm",
       "slug": "2017-toyota-camry-se-406167",
       "firstSeenAt": "2026-12-23T19:26:23.429Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "4T1KZ1AK8MU059246",
@@ -15839,7 +15749,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2021-Toyota-Camry-418248efac18037e9f76b2d2d2cfd533.htm",
       "slug": "2021-toyota-camry-xse-v6-059246",
       "firstSeenAt": "2026-12-04T21:19:05.879Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5FNRL6H72KB002436",
@@ -15883,7 +15793,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Honda/2019-Honda-Odyssey-6f9fec9aac182fbcc87d772bd9af50a3.htm",
       "slug": "2019-honda-odyssey-ex-l-002436",
       "firstSeenAt": "2026-12-12T06:19:13.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5FNRL6H74KB074965",
@@ -15928,7 +15838,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Honda/2019-Honda-Odyssey-63a29c4eac18224eefc6e7deae6e6917.htm",
       "slug": "2019-honda-odyssey-ex-l-074965",
       "firstSeenAt": "2026-10-22T17:50:20.346Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5FNYG2H71SB009547",
@@ -15973,7 +15883,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Honda/2025-Honda-Pilot-0191e926ac18551004d3805de86f465e.htm",
       "slug": "2025-honda-pilot-touring-009547",
       "firstSeenAt": "2026-10-03T16:56:32.827Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5FPYK3F56PB004378",
@@ -16018,7 +15928,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Honda/2023-Honda-Ridgeline-93b1e9e2ac18228a522319e7814a63e7.htm",
       "slug": "2023-honda-ridgeline-rtl-004378",
       "firstSeenAt": "2026-12-17T18:11:06.027Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5LM5J6XC7RGL01853",
@@ -16063,7 +15973,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Lincoln/2024-Lincoln-Aviator-82874c6cac1855383c0fb2123f78a82a.htm",
       "slug": "2024-lincoln-aviator-premiere-l01853",
       "firstSeenAt": "2026-11-19T21:08:24.931Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5NMJE3DE9RH342525",
@@ -16108,7 +16018,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Hyundai/2024-Hyundai-Tucson-ddbc3b72ac185fa6e5f523fc01dbad3c.htm",
       "slug": "2024-hyundai-tucson-limited-342525",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5TDESKFC9TS229260",
@@ -16153,7 +16063,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2026-Toyota-Sienna-8e8ee315ac1805cabd78b9e7eee129c6.htm",
       "slug": "2026-toyota-sienna-platinum-229260",
       "firstSeenAt": "2026-12-17T18:11:06.027Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "5TFDW5F10JX774321",
@@ -16189,7 +16099,7 @@
       "sourceUrl": null,
       "slug": "2018-toyota-tundra-sr5-774321",
       "firstSeenAt": "2026-12-27T18:19:33.274Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "7SVAAABA4TX076254",
@@ -16234,7 +16144,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2026-Toyota-Sequoia-a32868bfac181f936143670f92b3536d.htm",
       "slug": "2026-toyota-sequoia-trd-pro-076254",
       "firstSeenAt": "2026-12-20T17:35:10.500Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "JN8AY2NF8H9304498",
@@ -16278,7 +16188,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Nissan/2017-Nissan-Armada-93b1e8cdac181757888731c73d3f12c3.htm",
       "slug": "2017-nissan-armada-platinum-304498",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "JTDACAAJXT3039402",
@@ -16323,7 +16233,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2026-Toyota-Crown-Signia-3e19bd38ac180b4132bfb5714dc7190e.htm",
       "slug": "2026-toyota-crown-signia-limited-039402",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "JTEKU5JR4R6236292",
@@ -16367,7 +16277,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Toyota/2024-Toyota-4Runner-98a3c707ac18228a522319e70a940d0f.htm",
       "slug": "2024-toyota-4runner-limited-236292",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "JTJAM7BX6M5291542",
@@ -16411,7 +16321,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/LEXUS/2021-LEXUS-GX-a8f172bbac18582232194adcb04f4fe8.htm",
       "slug": "2021-lexus-gx-460-291542",
       "firstSeenAt": "2026-12-19T17:26:09.280Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL77LFEP0TC306694",
@@ -16456,7 +16366,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trax-7f18af4bac185053f293a01e55121354.htm",
       "slug": "2026-chevrolet-trax-ls-306694",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL77LGEP1TC307455",
@@ -16501,7 +16411,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trax-eee8da0aac180098537b84dc0c8f727b.htm",
       "slug": "2026-chevrolet-trax-1rs-307455",
       "firstSeenAt": "2026-12-05T21:05:14.329Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL77LHEP2TC307017",
@@ -16546,7 +16456,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trax-6b267dfbac185aacf59d08808093e9b5.htm",
       "slug": "2026-chevrolet-trax-lt-307017",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL77LHEP9TC306821",
@@ -16591,7 +16501,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trax-da4e81bfac18199a12c5e531fdff7c41.htm",
       "slug": "2026-chevrolet-trax-lt-306821",
       "firstSeenAt": "2026-11-24T22:53:16.614Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MMSL0TB298260",
@@ -16636,7 +16546,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-b14e7cadac1841cfc1567c1efbefd50c.htm",
       "slug": "2026-chevrolet-trailblazer-ls-298260",
       "firstSeenAt": "2026-11-12T20:36:58.221Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MMSL2TB277054",
@@ -16681,7 +16591,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-6c72251eac18112a917d960949c550aa.htm",
       "slug": "2026-chevrolet-trailblazer-ls-277054",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MMSL3TB251501",
@@ -16726,7 +16636,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-7f8a9f44ac18083a2914417f64aaecfe.htm",
       "slug": "2026-chevrolet-trailblazer-ls-251501",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL2PB194229",
@@ -16771,7 +16681,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Trailblazer-1d3d3d07ac1842a55f7b3fecf43945bc.htm",
       "slug": "2023-chevrolet-trailblazer-lt-194229",
       "firstSeenAt": "2026-12-03T15:32:57.793Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL3TB241276",
@@ -16816,7 +16726,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-94922780ac182bafa05e7feef3bf3f8c.htm",
       "slug": "2026-chevrolet-trailblazer-lt-241276",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL3TB294432",
@@ -16861,7 +16771,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-6c722677ac185ca9e7e2cb7f0fd3364d.htm",
       "slug": "2026-chevrolet-trailblazer-lt-294432",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL4TB287876",
@@ -16906,7 +16816,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-62261770ac18518ba815d9f2d2cea356.htm",
       "slug": "2026-chevrolet-trailblazer-lt-287876",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL4TB288297",
@@ -16951,7 +16861,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-8d43c327ac1849bfafd15ef5231a14d3.htm",
       "slug": "2026-chevrolet-trailblazer-lt-288297",
       "firstSeenAt": "2026-09-30T21:49:45.081Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL6TB281528",
@@ -16996,7 +16906,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-9ac7f518ac1851979897d8865ff7f74e.htm",
       "slug": "2026-chevrolet-trailblazer-lt-281528",
       "firstSeenAt": "2026-09-30T21:49:45.081Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL6TB283781",
@@ -17041,7 +16951,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-6c722412ac1813b262e6ac10801eb805.htm",
       "slug": "2026-chevrolet-trailblazer-lt-283781",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSL7TB287936",
@@ -17086,7 +16996,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-8d43c450ac181ba235d0c04288159ecc.htm",
       "slug": "2026-chevrolet-trailblazer-lt-287936",
       "firstSeenAt": "2026-12-18T17:57:37.571Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MPSLXTB296310",
@@ -17131,7 +17041,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/new/Chevrolet/2026-Chevrolet-Trailblazer-6714c5cdac184d75e32c2e10e924982e.htm",
       "slug": "2026-chevrolet-trailblazer-lt-296310",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KL79MTSL4PB117225",
@@ -17150,7 +17060,7 @@
       "exteriorColor": "Summit White",
       "interiorColor": "Jet Black With Red Accents",
       "doors": null,
-      "mileage": 59488,
+      "mileage": 59515,
       "availability": null,
       "dealer": null,
       "sourcePrice": 18990,
@@ -17176,7 +17086,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Chevrolet/2023-Chevrolet-Trailblazer-9a8f7bd6ac180452357e7dbbe1a14439.htm",
       "slug": "2023-chevrolet-trailblazer-rs-117225",
       "firstSeenAt": "2026-09-26T15:40:04.891Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     },
     {
       "id": "KNDPM3AC5L7631545",
@@ -17221,7 +17131,7 @@
       "sourceUrl": "https://www.escudechevrolet.com/used/Kia/2020-Kia-Sportage-3c2399f0ac184e8ee10f99ebf61f30b5.htm",
       "slug": "2020-kia-sportage-lx-631545",
       "firstSeenAt": "2026-12-04T21:19:05.879Z",
-      "lastSeenAt": "2026-12-28T23:09:55.084Z"
+      "lastSeenAt": "2026-12-29T20:36:08.284Z"
     }
   ]
 }
