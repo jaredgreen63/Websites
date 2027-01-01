@@ -1,5 +1,90 @@
 [
   {
+    "at": "2027-01-01T20:38:56.029Z",
+    "adapter": "shiftly",
+    "fetched": 374,
+    "published": 374,
+    "added": [
+      "1FT7W2BT9HEC73999",
+      "1GC4KMEZ1VF113132",
+      "1GCPABEK1TZ586404",
+      "1GCPKBEK2TZ590149",
+      "1GCPSBEE0V1131830",
+      "1GCPTDEE1V1141582",
+      "1GCUDJEL0RZ275777",
+      "1GNS6PKD2VR114690",
+      "1GNS6PKD9VR203382",
+      "1GNSCNKD3MR311086",
+      "2GC4KNE72T1254395",
+      "2GCUKDED4T1261476",
+      "2GCUKEED3T1262513",
+      "3GNAXNEG1PL132093",
+      "KL77LFEP3TC307189"
+    ],
+    "removed": [
+      "1G1YU3D61G5602452",
+      "1GCPKBEK6TZ529936",
+      "1GNEVLKS6RJ212276",
+      "3GCPWCED1LG277167",
+      "3GNARHEG3VL185676",
+      "3TMDZ5BN1NM128927"
+    ],
+    "repriced": [
+      {
+        "id": "1FMEE5DP2NLB38863",
+        "from": 36990,
+        "to": 36388
+      },
+      {
+        "id": "1FTFW1RG2SFB70861",
+        "from": 73749,
+        "to": 73390
+      },
+      {
+        "id": "1GCPTFEK9T1108196",
+        "from": 44529,
+        "to": 44196
+      },
+      {
+        "id": "1GNS6FRD5SR311347",
+        "from": 66400,
+        "to": 65983
+      },
+      {
+        "id": "1GNS6GRL7SR159908",
+        "from": 73100,
+        "to": 72890
+      },
+      {
+        "id": "1GNSKFKD3NR199495",
+        "from": 35390,
+        "to": 35199
+      },
+      {
+        "id": "2GC4YME76R1194249",
+        "from": 43800,
+        "to": 43515
+      },
+      {
+        "id": "2GC4YPEY0N1219943",
+        "from": 45600,
+        "to": 45290
+      },
+      {
+        "id": "4S4BTAPC5P3214234",
+        "from": 26700,
+        "to": 26490
+      },
+      {
+        "id": "JTDACAAJXT3039402",
+        "from": 45798,
+        "to": 46000
+      }
+    ],
+    "unchanged": 349,
+    "ok": true
+  },
+  {
     "at": "2026-12-31T20:22:35.723Z",
     "adapter": "shiftly",
     "fetched": 365,
@@ -6031,30 +6116,6 @@
     ],
     "repriced": [],
     "unchanged": 338,
-    "ok": true
-  },
-  {
-    "at": "2026-11-01T18:14:20.103Z",
-    "adapter": "shiftly",
-    "fetched": 349,
-    "published": 349,
-    "added": [
-      "3GCUKTEC1GG190509"
-    ],
-    "removed": [
-      "1GCPSCEK9T1318444",
-      "1GCUKJELXTZ334847",
-      "1GNERJKX3KJ193616",
-      "1GNSKBKCXJR346745",
-      "3GCPDBEK9PG212331",
-      "3GNAXHEGXTL360069",
-      "5NMJA3DE8RH392229",
-      "KL77LGEP1TC253008",
-      "KL77LGEP4TC253584",
-      "KL77LGEP6TC253294"
-    ],
-    "repriced": [],
-    "unchanged": 348,
     "ok": true
   }
 ]
